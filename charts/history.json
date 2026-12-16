@@ -1,0 +1,145 @@
+{
+  "rows": {
+    "2026-11-30": {
+      "Monarch Playwright": 3091,
+      "Monarch TestComplete": 128,
+      "iQuote Playwright": 1267,
+      "iQuote TestComplete": 146,
+      "automated": 14
+    },
+    "2026-12-01": {
+      "Monarch Playwright": 3092,
+      "Monarch TestComplete": 197,
+      "iQuote Playwright": 1270,
+      "iQuote TestComplete": 146,
+      "automated": 14
+    },
+    "2026-12-02": {
+      "Monarch Playwright": 2906,
+      "Monarch TestComplete": 186,
+      "iQuote Playwright": 1270,
+      "iQuote TestComplete": 146,
+      "automated": 206,
+      "open_defects": 14,
+      "found_defects": 14
+    },
+    "2026-12-03": {
+      "Monarch Playwright": 2906,
+      "Monarch TestComplete": 186,
+      "iQuote Playwright": 1270,
+      "iQuote TestComplete": 146,
+      "automated": 206,
+      "open_defects": 14,
+      "found_defects": 14
+    },
+    "2026-12-04": {
+      "Monarch Playwright": 2888,
+      "Monarch TestComplete": 253,
+      "iQuote Playwright": 1261,
+      "iQuote TestComplete": 146,
+      "automated": 278,
+      "open_defects": 17,
+      "found_defects": 17
+    },
+    "2026-12-05": {
+      "Monarch Playwright": 2888,
+      "Monarch TestComplete": 253,
+      "iQuote Playwright": 1261,
+      "iQuote TestComplete": 146,
+      "automated": 278,
+      "open_defects": 17,
+      "found_defects": 17
+    },
+    "2026-12-06": {
+      "Monarch Playwright": 2876,
+      "Monarch TestComplete": 254,
+      "iQuote Playwright": 1261,
+      "iQuote TestComplete": 146,
+      "automated": 290,
+      "open_defects": 17,
+      "found_defects": 17
+    },
+    "2026-12-07": {
+      "Monarch Playwright": 2651,
+      "Monarch TestComplete": 242,
+      "iQuote Playwright": 1264,
+      "iQuote TestComplete": 141,
+      "automated": 571,
+      "open_defects": 23,
+      "found_defects": 23
+    },
+    "2026-12-08": {
+      "Monarch Playwright": 2185,
+      "Monarch TestComplete": 245,
+      "iQuote Playwright": 1265,
+      "iQuote TestComplete": 137,
+      "automated": 1091,
+      "open_defects": 24,
+      "found_defects": 24
+    },
+    "2026-12-09": {
+      "Monarch Playwright": 2158,
+      "Monarch TestComplete": 248,
+      "iQuote Playwright": 1265,
+      "iQuote TestComplete": 137,
+      "automated": 1167,
+      "open_defects": 29,
+      "found_defects": 30
+    },
+    "2026-12-10": {
+      "Monarch Playwright": 2091,
+      "Monarch TestComplete": 244,
+      "iQuote Playwright": 1265,
+      "iQuote TestComplete": 141,
+      "automated": 1299,
+      "open_defects": 33,
+      "found_defects": 35
+    },
+    "2026-12-11": {
+      "Monarch Playwright": 2081,
+      "Monarch TestComplete": 244,
+      "iQuote Playwright": 1265,
+      "iQuote TestComplete": 138,
+      "automated": 1365,
+      "open_defects": 32,
+      "found_defects": 35
+    },
+    "2026-12-13": {
+      "Monarch Playwright": 2081,
+      "Monarch TestComplete": 238,
+      "iQuote Playwright": 1265,
+      "iQuote TestComplete": 136,
+      "automated": 1396,
+      "open_defects": 32,
+      "found_defects": 35
+    },
+    "2026-12-14": {
+      "Monarch Playwright": 2056,
+      "Monarch TestComplete": 235,
+      "iQuote Playwright": 1266,
+      "iQuote TestComplete": 125,
+      "automated": 1440,
+      "open_defects": 33,
+      "found_defects": 36
+    },
+    "2026-12-15": {
+      "Monarch Playwright": 1979,
+      "Monarch TestComplete": 224,
+      "iQuote Playwright": 1266,
+      "iQuote TestComplete": 118,
+      "automated": 1627,
+      "open_defects": 36,
+      "found_defects": 39
+    },
+    "2026-12-16": {
+      "Monarch Playwright": 1959,
+      "Monarch TestComplete": 224,
+      "iQuote Playwright": 1266,
+      "iQuote TestComplete": 116,
+      "automated": 1649,
+      "open_defects": 36,
+      "found_defects": 39
+    }
+  },
+  "note": "30 Nov: 70 Monarch test cases had no tool label. On 1 Dec, 69 were labelled TestComplete and 1 Playwright, which is why Monarch TestComplete rose from 128 to 197."
+}

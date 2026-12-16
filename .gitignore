@@ -1,0 +1,9 @@
+# Generated on every run
+charts/*.png
+charts/page.html
+charts/actuals.json
+__pycache__/
+*.pyc
+# Never commit credentials
+.env
+*.token

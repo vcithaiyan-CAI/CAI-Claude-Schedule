@@ -1,0 +1,6 @@
+Refresh the live tracking page (Confluence page <PAGE_ID>). One script builds the whole page (text, tables, charts, projected finish and the daily history) from live Jira and publishes it. Do not edit the page by hand.
+
+Run this in PowerShell. It reads credentials from the user's saved environment variables; never print them. Use the exact Python that has matplotlib installed (the default python on PATH can be a different one):
+$env:ATLASSIAN_EMAIL = [Environment]::GetEnvironmentVariable("ATLASSIAN_EMAIL","User"); $env:ATLASSIAN_API_TOKEN = [Environment]::GetEnvironmentVariable("ATLASSIAN_API_TOKEN","User"); $env:PYTHONIOENCODING="utf-8"; & "<FULL PATH TO python.exe>" "<PATH>\Live_Tracking_Board_Kit\tools\bedrock_page.py" --out "<PATH>\Live_Tracking_Board_Kit\charts"
+
+Success looks like: "built page.html ...", one "created:" or "updated:" line per chart (five charts in the original: burndown and weekly-goal for each of two products, plus defects found vs closed), and "published version N". If it fails, report the exact error line and do nothing else; do not retry in a loop and do not fall back to editing the page manually. Then report in two sentences: the published version, and the totals and automated counts shown on the page.
