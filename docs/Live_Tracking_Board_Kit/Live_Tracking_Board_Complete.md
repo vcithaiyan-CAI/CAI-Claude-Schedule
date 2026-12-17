@@ -316,7 +316,7 @@ This is what the finished board does, and the decisions that shaped it. Use it a
 **Page layout (in order)**
 
 1. Info panel: goal, window, rates, resources, links.
-2. Progress by track: Total, per product, then per product and tool, with In scope split into three columns (as of the cut-off date, added after it, and In scope Total), then Automated, Yet to automate and Blocked. The split uses the Jira creation date (`NEW_FROM`), so the first two columns add up to the Total. The Automated and Blocked numbers link to the Jira lists.
+2. Progress by track: Total, per product, then per product and tool, with In scope split into three columns (as of the cut-off date, added after it, and In scope Total), then Automated, Yet to automate, Blocked and Blocking Defects. The split uses the Jira creation date (`NEW_FROM`), so the first two columns add up to the Total. The Automated and Blocked numbers link to the Jira lists. Blocking Defects counts the distinct open Bug issues that a `Blocks` link ties to a blocked in-scope test case, and links to those bugs. The All / Total row counts each bug once.
 3. One section per product:
    - burndown chart ("items still to automate vs goal"), weekly axis running to the projected finish
    - weekly-goal chart (goal vs actual)
@@ -373,6 +373,7 @@ This is what the finished board does, and the decisions that shaped it. Use it a
 | 20 | Per-person tables: "Before the plan started" is always the first row (even when 0), followed by Today and Yesterday rows, then the weeks |
 | 21 | Per-person tables: Today and Yesterday rows first, then the weeks newest first, then "Before the plan started" (above Total) |
 | 22 | Progress by track: In scope is split into three columns, "as of 1 Dec" (created before the cut-off), "added after 1 Dec" (created on or after it) and "In scope (Total)"; the same split is in the by-tool table. The cut-off is the single `NEW_FROM` setting |
+| 23 | Progress by track: a last column, "Blocking Defects", counts distinct open Bug issues linked by a `Blocks` link from the blocked in-scope test cases (other link types such as Relates or Bonfire Testing are not counted). It links to those bugs in Jira |
 
 ---
 
@@ -1122,6 +1123,35 @@ def keys_cell(count, keys, fallback_jql, flags):
     return (n(count), jql_url(fallback_jql))
 
 
+def blocking_bugs(base):
+    """Distinct open Bug keys that a 'Blocks' link ties to this product's blocked in-scope test cases."""
+    keys, token = set(), None
+    while True:
+        body = {"jql": f"{base} and labels = Blocked", "fields": ["issuelinks"], "maxResults": 100}
+        if token:
+            body["nextPageToken"] = token
+        r = bc.api("POST", "/rest/api/3/search/jql", body)
+        for issue in r.get("issues", []):
+            for link_ in issue["fields"].get("issuelinks", []):
+                if link_["type"]["name"] != "Blocks":
+                    continue
+                other = link_.get("outwardIssue") or link_.get("inwardIssue") or {}
+                fields = other.get("fields") or {}
+                if fields.get("issuetype", {}).get("name") != "Bug":
+                    continue
+                if fields.get("status", {}).get("statusCategory", {}).get("key") == "done":
+                    continue  # a closed bug no longer blocks anything
+                keys.add(other["key"])
+        token = r.get("nextPageToken")
+        if not token or r.get("isLast"):
+            return sorted(keys)
+
+
+def blocking_cell(keys):
+    """Count of distinct blocking defects; links to those bugs in Jira."""
+    return keys_cell(len(keys), keys, "issuetype = Bug AND labels = Bedrock-Test", [])
+
+
 def gather():
     """Live counts per product."""
     data = {}
@@ -1139,6 +1169,7 @@ def gather():
             c["added_" + tool] = bc.jira_count(f"{base} and labels = {tool}{new_q}")
         c["automated"] = bc.jira_count(f"{base} and labels = Automated")
         c["unlabelled"] = max(0, c["total"] - c["Playwright"] - c["TestComplete"])
+        c["blocking"] = blocking_bugs(base)
         data[product] = c
     return data
 
@@ -1576,19 +1607,22 @@ def build_html(data, res_by_product, actuals, hist, today, defects, uncounted=No
                  count_cell(all_added, f'({all_scope}) and created >= "{cut}" ORDER BY created DESC'),
                  count_cell(tot, f"({all_scope}) ORDER BY key")]
     a(table(["Track", f"In scope (as of {NEW_FROM.day} {NEW_FROM:%b})", f"In scope (added after {NEW_FROM.day} {NEW_FROM:%b})",
-             "In scope (Total)", "Automated", "Yet to automate", "Blocked"],
+             "In scope (Total)", "Automated", "Yet to automate", "Blocked", "Blocking Defects"],
             [["All / Total"] + all_split + [
                 count_cell(auto, f"({all_scope}) and labels = Automated ORDER BY key"),
                 n(tot - auto),
-                count_cell(mp["blocked"] + ip["blocked"], f"({all_scope}) and labels = Blocked ORDER BY key")],
+                count_cell(mp["blocked"] + ip["blocked"], f"({all_scope}) and labels = Blocked ORDER BY key"),
+                blocking_cell(sorted(set(mp["blocking"]) | set(ip["blocking"])))],
              ["Monarch"] + split_cells(bases["Monarch"], mp) + [
                 count_cell(mp["automated"], f"{bases['Monarch']} and labels = Automated ORDER BY key"),
                 n(mp["total"] - mp["automated"]),
-                count_cell(mp["blocked"], f"{bases['Monarch']} and labels = Blocked ORDER BY key")],
+                count_cell(mp["blocked"], f"{bases['Monarch']} and labels = Blocked ORDER BY key"),
+                blocking_cell(mp["blocking"])],
              ["iQuote"] + split_cells(bases["iQuote"], ip) + [
                 count_cell(ip["automated"], f"{bases['iQuote']} and labels = Automated ORDER BY key"),
                 n(ip["total"] - ip["automated"]),
-                count_cell(ip["blocked"], f"{bases['iQuote']} and labels = Blocked ORDER BY key")]]))
+                count_cell(ip["blocked"], f"{bases['iQuote']} and labels = Blocked ORDER BY key"),
+                blocking_cell(ip["blocking"])]]))
     a("<p>By tool:</p>")
     rows = []
     for p, c in (("Monarch", mp), ("iQuote", ip)):
@@ -1803,6 +1837,8 @@ def build_html(data, res_by_product, actuals, hist, today, defects, uncounted=No
       f"<li><strong>In scope split:</strong> In scope (as of {NEW_FROM.day} {NEW_FROM:%b}) = created before "
       f"{NEW_FROM.day} {NEW_FROM:%b}; In scope (added after {NEW_FROM.day} {NEW_FROM:%b}) = created on or after it; "
       "the two add up to In scope (Total). These use the Jira creation date, not the date a filter or label changed.</li>"
+      "<li><strong>Blocking Defects:</strong> distinct open Bug issues linked by a <code>Blocks</code> link from a blocked "
+      "in-scope test case. The total counts each bug once, even if it blocks tests in both products.</li>"
       "<li><strong>New test cases:</strong> in-scope test cases (label <code>Bedrock-Test</code>, issue type Test) "
       "created on or after 1 Dec 2026, by Jira creation date in IST. Not in any filter = same test cases that match "
       "none of the scope filters; they are not in the Monarch, iQuote or Total numbers.</li>"
