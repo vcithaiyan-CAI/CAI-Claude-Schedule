@@ -316,7 +316,7 @@ This is what the finished board does, and the decisions that shaped it. Use it a
 **Page layout (in order)**
 
 1. Info panel: goal, window, rates, resources, links.
-2. Progress by track: Total, per product, then per product and tool, with In scope, Automated, Yet to automate and Blocked. The Automated and Blocked numbers link to the Jira lists.
+2. Progress by track: Total, per product, then per product and tool, with In scope split into three columns (as of the cut-off date, added after it, and In scope Total), then Automated, Yet to automate and Blocked. The split uses the Jira creation date (`NEW_FROM`), so the first two columns add up to the Total. The Automated and Blocked numbers link to the Jira lists.
 3. One section per product:
    - burndown chart ("items still to automate vs goal"), weekly axis running to the projected finish
    - weekly-goal chart (goal vs actual)
@@ -372,6 +372,7 @@ This is what the finished board does, and the decisions that shaped it. Use it a
 | 19 | Items created with the done label already on them (no label-add event in the history) are credited to their creator, on the created day, instead of a "(label from creation)" row |
 | 20 | Per-person tables: "Before the plan started" is always the first row (even when 0), followed by Today and Yesterday rows, then the weeks |
 | 21 | Per-person tables: Today and Yesterday rows first, then the weeks newest first, then "Before the plan started" (above Total) |
+| 22 | Progress by track: In scope is split into three columns, "as of 1 Dec" (created before the cut-off), "added after 1 Dec" (created on or after it) and "In scope (Total)"; the same split is in the by-tool table. The cut-off is the single `NEW_FROM` setting |
 
 ---
 

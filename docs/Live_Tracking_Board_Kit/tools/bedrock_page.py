@@ -87,8 +87,8 @@ def jql_url(jql):
 
 
 def count_cell(count, jql):
-    """A count that opens the matching Jira search (plain text when the count is 0)."""
-    return (n(count), jql_url(jql)) if count else n(count)
+    """A count that opens the matching Jira search (zero counts link too, so every number is clickable)."""
+    return (n(count), jql_url(jql))
 
 
 def keys_in(by_date, lo, hi):
@@ -115,6 +115,11 @@ def gather():
             c["auto_" + tool] = bc.jira_count(f"{base} and labels = Automated and labels = {tool}")
             c["blocked_" + tool] = bc.jira_count(f"{base} and labels = Blocked and labels = {tool}")
         c["blocked"] = bc.jira_count(f"{base} and labels = Blocked")
+        # In scope split by creation date: "added" = created on or after NEW_FROM; the rest is "as of NEW_FROM"
+        new_q = f' and created >= "{NEW_FROM.isoformat()}"'
+        c["added"] = bc.jira_count(base + new_q)
+        for tool in ("Playwright", "TestComplete"):
+            c["added_" + tool] = bc.jira_count(f"{base} and labels = {tool}{new_q}")
         c["automated"] = bc.jira_count(f"{base} and labels = Automated")
         c["unlabelled"] = max(0, c["total"] - c["Playwright"] - c["TestComplete"])
         data[product] = c
@@ -542,29 +547,48 @@ def build_html(data, res_by_product, actuals, hist, today, defects, uncounted=No
     a("<h2>1. Progress by track (live)</h2>")
     bases = bc.BASES
     all_scope = "(" + ") or (".join(bases.values()) + ")"
-    a(table(["Track", "In scope", "Automated", "Yet to automate", "Blocked"],
-            [["All / Total", n(tot), count_cell(auto, f"({all_scope}) and labels = Automated ORDER BY key"),
-              n(tot - auto),
-              count_cell(mp["blocked"] + ip["blocked"], f"({all_scope}) and labels = Blocked ORDER BY key")],
-             ["Monarch", n(mp["total"]),
-              count_cell(mp["automated"], f"{bases['Monarch']} and labels = Automated ORDER BY key"),
-              n(mp["total"] - mp["automated"]),
-              count_cell(mp["blocked"], f"{bases['Monarch']} and labels = Blocked ORDER BY key")],
-             ["iQuote", n(ip["total"]),
-              count_cell(ip["automated"], f"{bases['iQuote']} and labels = Automated ORDER BY key"),
-              n(ip["total"] - ip["automated"]),
-              count_cell(ip["blocked"], f"{bases['iQuote']} and labels = Blocked ORDER BY key")]]))
+    cut = NEW_FROM.isoformat()
+
+    def split_cells(base, c):
+        """In scope as of the cut-off, added after it, and the total; each is a link to the Jira list."""
+        return [count_cell(c["total"] - c["added"], f'{base} and created < "{cut}" ORDER BY key'),
+                count_cell(c["added"], f'{base} and created >= "{cut}" ORDER BY created DESC'),
+                count_cell(c["total"], f"{base} ORDER BY key")]
+    all_added = mp["added"] + ip["added"]
+    all_split = [count_cell(tot - all_added, f'({all_scope}) and created < "{cut}" ORDER BY key'),
+                 count_cell(all_added, f'({all_scope}) and created >= "{cut}" ORDER BY created DESC'),
+                 count_cell(tot, f"({all_scope}) ORDER BY key")]
+    a(table(["Track", f"In scope (as of {NEW_FROM.day} {NEW_FROM:%b})", f"In scope (added after {NEW_FROM.day} {NEW_FROM:%b})",
+             "In scope (Total)", "Automated", "Yet to automate", "Blocked"],
+            [["All / Total"] + all_split + [
+                count_cell(auto, f"({all_scope}) and labels = Automated ORDER BY key"),
+                n(tot - auto),
+                count_cell(mp["blocked"] + ip["blocked"], f"({all_scope}) and labels = Blocked ORDER BY key")],
+             ["Monarch"] + split_cells(bases["Monarch"], mp) + [
+                count_cell(mp["automated"], f"{bases['Monarch']} and labels = Automated ORDER BY key"),
+                n(mp["total"] - mp["automated"]),
+                count_cell(mp["blocked"], f"{bases['Monarch']} and labels = Blocked ORDER BY key")],
+             ["iQuote"] + split_cells(bases["iQuote"], ip) + [
+                count_cell(ip["automated"], f"{bases['iQuote']} and labels = Automated ORDER BY key"),
+                n(ip["total"] - ip["automated"]),
+                count_cell(ip["blocked"], f"{bases['iQuote']} and labels = Blocked ORDER BY key")]]))
     a("<p>By tool:</p>")
     rows = []
     for p, c in (("Monarch", mp), ("iQuote", ip)):
         for tool in ("Playwright", "TestComplete"):
-            rows.append([p, tool, n(c[tool]),
+            tool_q = f"{bases[p]} and labels = {tool}"
+            rows.append([p, tool,
+                         count_cell(c[tool] - c["added_" + tool], f'{tool_q} and created < "{cut}" ORDER BY key'),
+                         count_cell(c["added_" + tool], f'{tool_q} and created >= "{cut}" ORDER BY created DESC'),
+                         count_cell(c[tool], f"{tool_q} ORDER BY key"),
                          count_cell(c["auto_" + tool],
                                     f"{bases[p]} and labels = Automated and labels = {tool} ORDER BY key"),
                          n(c[tool] - c["auto_" + tool]),
                          count_cell(c["blocked_" + tool],
                                     f"{bases[p]} and labels = Blocked and labels = {tool} ORDER BY key")])
-    a(table(["Track", "Tool", "In scope", "Automated", "Yet to automate", "Blocked"], rows))
+    a(table(["Track", "Tool", f"In scope (as of {NEW_FROM.day} {NEW_FROM:%b})",
+             f"In scope (added after {NEW_FROM.day} {NEW_FROM:%b})", "In scope (Total)", "Automated",
+             "Yet to automate", "Blocked"], rows))
     a("<p>The numbers in the Automated and Blocked columns are links: click one to open those test cases in Jira. "
       "Blocked = test cases in scope with the label <code>Blocked</code>; they are still counted in Yet to automate.</p>")
     a(f"<p>Not labelled Playwright or TestComplete: Monarch {mp['unlabelled']}, iQuote {ip['unlabelled']}. They count "
@@ -727,7 +751,7 @@ def build_html(data, res_by_product, actuals, hist, today, defects, uncounted=No
                      count_cell(sum(sm[k]["total"] - sm[k]["auto"] for k in keys),
                                 f"({base_j}) and labels not in (Automated) ORDER BY created DESC"),
                      count_cell(sum(sm[k]["blocked"] for k in keys), f"({base_j}) and labels = Blocked ORDER BY created DESC"),
-                     count_cell(this_wk, wk_j + " ORDER BY created DESC") if this_wk else n(this_wk)])
+                     count_cell(this_wk, wk_j + " ORDER BY created DESC")])
     a(table(["Track", f"New since {NEW_FROM.day} {NEW_FROM:%b}", "Automated", "Yet to automate", "Blocked",
              "New this week"], rows))
     a("<h3>New test cases per week</h3>")
@@ -759,6 +783,9 @@ def build_html(data, res_by_product, actuals, hist, today, defects, uncounted=No
       "<li><strong>Tool:</strong> the label <code>Playwright</code> or <code>TestComplete</code>.</li>"
       "<li><strong>Automated:</strong> the label <code>Automated</code>. Jira status and assignee are not used.</li>"
       "<li><strong>Yet to automate:</strong> in scope minus automated.</li>"
+      f"<li><strong>In scope split:</strong> In scope (as of {NEW_FROM.day} {NEW_FROM:%b}) = created before "
+      f"{NEW_FROM.day} {NEW_FROM:%b}; In scope (added after {NEW_FROM.day} {NEW_FROM:%b}) = created on or after it; "
+      "the two add up to In scope (Total). These use the Jira creation date, not the date a filter or label changed.</li>"
       "<li><strong>New test cases:</strong> in-scope test cases (label <code>Bedrock-Test</code>, issue type Test) "
       "created on or after 1 Dec 2026, by Jira creation date in IST. Not in any filter = same test cases that match "
       "none of the scope filters; they are not in the Monarch, iQuote or Total numbers.</li>"
