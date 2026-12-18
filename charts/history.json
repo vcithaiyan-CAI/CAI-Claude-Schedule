@@ -150,13 +150,13 @@
       "found_defects": 51
     },
     "2026-12-18": {
-      "Monarch Playwright": 1707,
-      "Monarch TestComplete": 215,
-      "iQuote Playwright": 1266,
+      "Monarch Playwright": 1579,
+      "Monarch TestComplete": 202,
+      "iQuote Playwright": 1245,
       "iQuote TestComplete": 101,
-      "automated": 2040,
-      "open_defects": 46,
-      "found_defects": 52
+      "automated": 2214,
+      "open_defects": 48,
+      "found_defects": 54
     }
   },
   "note": "30 Nov: 70 Monarch test cases had no tool label. On 1 Dec, 69 were labelled TestComplete and 1 Playwright, which is why Monarch TestComplete rose from 128 to 197."
