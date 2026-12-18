@@ -81,10 +81,18 @@ def is_fixed(issue):
 
 
 def actor_for_done(issue):
-    """(name, moved-at, to-status) of the person who put the issue into a Done status."""
+    """(name, moved-at, to-status) of the person credited with the fix.
+
+    The credit goes to the person who passed the defect (the first Done move, from a testing status, e.g.
+    Acceptance Testing -> Ready for Integration). If someone else later closed it, the closer is not credited.
+    Automation passes fall back to the closing logic below.
+    """
     moves = done_moves(issue)
     if not moves:
         return None
+    first = moves[0]
+    if first[0] not in AUTOMATION and first[3] in FIX_FROM_STATUSES:
+        return first[:3]
     last = moves[-1]
     if last[0] not in AUTOMATION:
         return last[:3]
