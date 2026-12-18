@@ -399,6 +399,62 @@ def person_table(product, act, today):
     return "".join(out)
 
 
+def all_person_table(actuals, today):
+    """One table for all products and tools: weeks in rows, people in columns. Each cell is summed across Monarch and
+    iQuote and across Playwright and TestComplete, with the same row order as the product tables."""
+    starts = [datetime.date.fromisoformat(x) for x in bc.WEEK_STARTS["Monarch"]]
+    weeks = [(w.replace(chr(10), " "), st) for (w, _), st in zip(bc.PLAN["Monarch"]["weeks"], starts) if st <= today]
+    pre_hi = (starts[0] - bc.ONE).isoformat()
+    people = {}  # person -> day -> keys, merged across products and tools
+    for product in ("Monarch", "iQuote"):
+        for who, bt in ((actuals.get(product) or {}).get("by_person") or {}).items():
+            m = people.setdefault(who, {})
+            for by_day in bt.values():
+                for d, ks in by_day.items():
+                    m.setdefault(d, []).extend(ks)
+    names = sorted(people, key=lambda w: -sum(len(ks) for ks in people[w].values()))
+    allm = {}
+    for m in people.values():
+        for d, ks in m.items():
+            allm.setdefault(d, []).extend(ks)
+    fallback = "(" + ") or (".join(bc.BASES.values()) + ") and labels = Automated"
+    wide = []
+
+    def cell(by_day, lo=None, hi=None):
+        keys = [k for d, ks in by_day.items() if (lo is None or lo <= d <= hi) for k in ks]
+        if not keys:
+            return "0"
+        url = jql_url(keys_jql(keys))
+        if len(url) <= MAX_URL:
+            return (n(len(keys)), url)
+        wide.append(True)
+        since = f' and updated >= "{lo}"' if lo and not lo.startswith("0000") else ""
+        return (n(len(keys)) + " *", jql_url(f"{fallback}{since} ORDER BY key"))
+
+    spans = []
+    for i, (lbl, st) in enumerate(weeks):
+        nxt = weeks[i + 1][1] if i + 1 < len(weeks) else None
+        spans.append((lbl, st.isoformat(), ((nxt - bc.ONE) if nxt else st + datetime.timedelta(days=6)).isoformat()))
+    rows = []
+    yday = today - bc.ONE
+    for lbl, day in ((f"Today {today:%d %b}", today), (f"Yesterday {yday:%d %b}", yday)):
+        dk = day.isoformat()
+        rows.append([lbl] + [cell(people[w], dk, dk) for w in names] + [cell(allm, dk, dk)])
+    for lbl, lo, hi in reversed(spans):
+        rows.append([lbl] + [cell(people[w], lo, hi) for w in names] + [cell(allm, lo, hi)])
+    rows.append(["Before the plan started"] + [cell(people[w], "0000-01-01", pre_hi) for w in names]
+                + [cell(allm, "0000-01-01", pre_hi)])
+    rows.append(["Total"] + [cell(people[w]) for w in names] + [cell(allm)])
+    out = [table(["Week (Mon–Sun)"] + names + ["Total"], rows, bold_last=True),
+           "<p>All four tables combined: each cell is the sum of Monarch and iQuote, and of Playwright and TestComplete. "
+           "A person who automates in both products appears once. The Total row matches the sum of the four product "
+           "tables above.</p>"]
+    if wide:
+        out.append("<p>* Too many test cases for an exact link: it opens all automated test cases (updated since that "
+                   "week started), not only this person's.</p>")
+    return "".join(out)
+
+
 def scope_check_jql():
     """Test cases that carry the scope label but match none of the scope filters (should be none)."""
     ids = sorted({x for s in re.findall(r"filter in \(([^)]*)\)", " ".join(bc.BASES.values()))
@@ -702,6 +758,9 @@ def build_html(data, res_by_product, actuals, hist, today, defects, uncounted=No
                         "test cases for this tool updated since that week started instead)" if flags else "") + ".</p>")
         a(person_table(product, act, today))
         sec += 1
+    a(f"<h2>{sec}. All products: test cases automated per person</h2>")
+    a(all_person_table(actuals, today))
+    sec += 1
 
     dstat = defect_section(defects, data, today, sec, a)
     sec += 1
