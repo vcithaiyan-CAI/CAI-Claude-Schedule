@@ -656,19 +656,19 @@ def build_html(data, res_by_product, actuals, hist, today, defects, uncounted=No
             [["All / Total"] + all_split + [
                 count_cell(auto, f"({all_scope}) and labels = Automated ORDER BY key"),
                 pct(auto, tot),
-                n(tot - auto),
+                count_cell(tot - auto, f"({all_scope}) and labels != Automated ORDER BY key"),
                 count_cell(mp["blocked"] + ip["blocked"], f"({all_scope}) and labels = Blocked ORDER BY key"),
                 blocking_cell(sorted(set(mp["blocking"]) | set(ip["blocking"])))],
              ["Monarch"] + split_cells(bases["Monarch"], mp) + [
                 count_cell(mp["automated"], f"{bases['Monarch']} and labels = Automated ORDER BY key"),
                 pct(mp["automated"], mp["total"]),
-                n(mp["total"] - mp["automated"]),
+                count_cell(mp["total"] - mp["automated"], f"{bases['Monarch']} and labels != Automated ORDER BY key"),
                 count_cell(mp["blocked"], f"{bases['Monarch']} and labels = Blocked ORDER BY key"),
                 blocking_cell(mp["blocking"])],
              ["iQuote"] + split_cells(bases["iQuote"], ip) + [
                 count_cell(ip["automated"], f"{bases['iQuote']} and labels = Automated ORDER BY key"),
                 pct(ip["automated"], ip["total"]),
-                n(ip["total"] - ip["automated"]),
+                count_cell(ip["total"] - ip["automated"], f"{bases['iQuote']} and labels != Automated ORDER BY key"),
                 count_cell(ip["blocked"], f"{bases['iQuote']} and labels = Blocked ORDER BY key"),
                 blocking_cell(ip["blocking"])]]))
     a("<p>By tool:</p>")
@@ -683,7 +683,8 @@ def build_html(data, res_by_product, actuals, hist, today, defects, uncounted=No
                          count_cell(c["auto_" + tool],
                                     f"{bases[p]} and labels = Automated and labels = {tool} ORDER BY key"),
                          pct(c["auto_" + tool], c[tool]),
-                         n(c[tool] - c["auto_" + tool]),
+                         count_cell(c[tool] - c["auto_" + tool],
+                                    f"{tool_q} and labels != Automated ORDER BY key"),
                          count_cell(c["blocked_" + tool],
                                     f"{bases[p]} and labels = Blocked and labels = {tool} ORDER BY key")])
     a(table(["Track", "Tool", f"In scope (as of {NEW_FROM.day} {NEW_FROM:%b})",

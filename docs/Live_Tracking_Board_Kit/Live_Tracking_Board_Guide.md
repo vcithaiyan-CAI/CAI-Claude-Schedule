@@ -343,6 +343,7 @@ This is what the finished board does, and the decisions that shaped it. Use it a
 | 24 | New section at the end of the product sections: "All products: test cases automated per person", one table with weeks in rows and people in columns, summed across Monarch and iQuote and across Playwright and TestComplete. Rows and totals follow the same rules as the product tables, and the Total row equals the sum of the four product tables |
 | 25 | Progress by track: a "% automated" column sits after Automated. It is Automated divided by In scope (Total), to one decimal place, for All / Total, Monarch and iQuote |
 | 26 | Progress by track, by-tool table: a "% automated" column sits after Automated, using the same rule for each product and tool (tool Automated divided by tool In scope (Total)) |
+| 27 | Progress by track: the Yet to automate numbers, in both tables, are links to the in-scope test cases that do not have the label Automated |
 
 ---
 
