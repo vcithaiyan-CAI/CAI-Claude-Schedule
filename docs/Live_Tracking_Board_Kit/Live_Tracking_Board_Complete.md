@@ -375,6 +375,8 @@ This is what the finished board does, and the decisions that shaped it. Use it a
 | 22 | Progress by track: In scope is split into three columns, "as of 1 Dec" (created before the cut-off), "added after 1 Dec" (created on or after it) and "In scope (Total)"; the same split is in the by-tool table. The cut-off is the single `NEW_FROM` setting |
 | 23 | Progress by track: a last column, "Blocking Defects", counts distinct open Bug issues linked by a `Blocks` link from the blocked in-scope test cases (other link types such as Relates or Bonfire Testing are not counted). It links to those bugs in Jira |
 | 24 | New section at the end of the product sections: "All products: test cases automated per person", one table with weeks in rows and people in columns, summed across Monarch and iQuote and across Playwright and TestComplete. Rows and totals follow the same rules as the product tables, and the Total row equals the sum of the four product tables |
+| 25 | Progress by track: a "% automated" column sits after Automated. It is Automated divided by In scope (Total), to one decimal place, for All / Total, Monarch and iQuote |
+| 26 | Progress by track, by-tool table: a "% automated" column sits after Automated, using the same rule for each product and tool (tool Automated divided by tool In scope (Total)) |
 
 ---
 
@@ -969,7 +971,9 @@ def upload(page_id, path):
     name = os.path.basename(path)
     content = open(path, "rb").read()
     q = urllib.parse.quote(name)
-    found = api("GET", f"/wiki/rest/api/content/{page_id}/child/attachment?filename={q}")
+    # v1 GET child/attachment is retired (410) on this site; v2 lists attachments. v1 POST upload still works.
+    found = api("GET", f"/wiki/api/v2/pages/{page_id}/attachments?filename={q}")
+    found["results"] = [a for a in found.get("results", []) if a.get("title") == name]
     body, hdr = multipart(name, content)
     if found.get("results"):
         att = found["results"][0]["id"]
@@ -1663,20 +1667,26 @@ def build_html(data, res_by_product, actuals, hist, today, defects, uncounted=No
     all_split = [count_cell(tot - all_added, f'({all_scope}) and created < "{cut}" ORDER BY key'),
                  count_cell(all_added, f'({all_scope}) and created >= "{cut}" ORDER BY created DESC'),
                  count_cell(tot, f"({all_scope}) ORDER BY key")]
+    def pct(part, whole):
+        """Share of the in-scope total that is automated, to one decimal place."""
+        return f"{100 * part / whole:.1f}%" if whole else "0.0%"
     a(table(["Track", f"In scope (as of {NEW_FROM.day} {NEW_FROM:%b})", f"In scope (added after {NEW_FROM.day} {NEW_FROM:%b})",
-             "In scope (Total)", "Automated", "Yet to automate", "Blocked", "Blocking Defects"],
+             "In scope (Total)", "Automated", "% automated", "Yet to automate", "Blocked", "Blocking Defects"],
             [["All / Total"] + all_split + [
                 count_cell(auto, f"({all_scope}) and labels = Automated ORDER BY key"),
+                pct(auto, tot),
                 n(tot - auto),
                 count_cell(mp["blocked"] + ip["blocked"], f"({all_scope}) and labels = Blocked ORDER BY key"),
                 blocking_cell(sorted(set(mp["blocking"]) | set(ip["blocking"])))],
              ["Monarch"] + split_cells(bases["Monarch"], mp) + [
                 count_cell(mp["automated"], f"{bases['Monarch']} and labels = Automated ORDER BY key"),
+                pct(mp["automated"], mp["total"]),
                 n(mp["total"] - mp["automated"]),
                 count_cell(mp["blocked"], f"{bases['Monarch']} and labels = Blocked ORDER BY key"),
                 blocking_cell(mp["blocking"])],
              ["iQuote"] + split_cells(bases["iQuote"], ip) + [
                 count_cell(ip["automated"], f"{bases['iQuote']} and labels = Automated ORDER BY key"),
+                pct(ip["automated"], ip["total"]),
                 n(ip["total"] - ip["automated"]),
                 count_cell(ip["blocked"], f"{bases['iQuote']} and labels = Blocked ORDER BY key"),
                 blocking_cell(ip["blocking"])]]))
@@ -1691,12 +1701,13 @@ def build_html(data, res_by_product, actuals, hist, today, defects, uncounted=No
                          count_cell(c[tool], f"{tool_q} ORDER BY key"),
                          count_cell(c["auto_" + tool],
                                     f"{bases[p]} and labels = Automated and labels = {tool} ORDER BY key"),
+                         pct(c["auto_" + tool], c[tool]),
                          n(c[tool] - c["auto_" + tool]),
                          count_cell(c["blocked_" + tool],
                                     f"{bases[p]} and labels = Blocked and labels = {tool} ORDER BY key")])
     a(table(["Track", "Tool", f"In scope (as of {NEW_FROM.day} {NEW_FROM:%b})",
              f"In scope (added after {NEW_FROM.day} {NEW_FROM:%b})", "In scope (Total)", "Automated",
-             "Yet to automate", "Blocked"], rows))
+             "% automated", "Yet to automate", "Blocked"], rows))
     a("<p>The numbers in the Automated and Blocked columns are links: click one to open those test cases in Jira. "
       "Blocked = test cases in scope with the label <code>Blocked</code>; they are still counted in Yet to automate.</p>")
     a(f"<p>Not labelled Playwright or TestComplete: Monarch {mp['unlabelled']}, iQuote {ip['unlabelled']}. They count "
@@ -1894,6 +1905,7 @@ def build_html(data, res_by_product, actuals, hist, today, defects, uncounted=No
       "<li><strong>Tool:</strong> the label <code>Playwright</code> or <code>TestComplete</code>.</li>"
       "<li><strong>Automated:</strong> the label <code>Automated</code>. Jira status and assignee are not used.</li>"
       "<li><strong>Yet to automate:</strong> in scope minus automated.</li>"
+      "<li><strong>% automated:</strong> automated divided by In scope (Total), to one decimal place.</li>"
       f"<li><strong>In scope split:</strong> In scope (as of {NEW_FROM.day} {NEW_FROM:%b}) = created before "
       f"{NEW_FROM.day} {NEW_FROM:%b}; In scope (added after {NEW_FROM.day} {NEW_FROM:%b}) = created on or after it; "
       "the two add up to In scope (Total). These use the Jira creation date, not the date a filter or label changed.</li>"
@@ -1922,11 +1934,12 @@ def build_html(data, res_by_product, actuals, hist, today, defects, uncounted=No
 
 
 def publish(page_id, body_html):
-    cur = bc.api("GET", f"/wiki/rest/api/content/{page_id}?expand=version")
-    payload = {"id": page_id, "type": "page", "title": cur["title"],
+    # v1 GET/PUT content is retired (410) on this site; use the v2 pages API.
+    cur = bc.api("GET", f"/wiki/api/v2/pages/{page_id}")
+    payload = {"id": page_id, "status": "current", "title": cur["title"],
                "version": {"number": cur["version"]["number"] + 1, "message": "Daily snapshot (page builder)"},
-               "body": {"storage": {"value": body_html, "representation": "storage"}}}
-    res = bc.api("PUT", f"/wiki/rest/api/content/{page_id}", payload)
+               "body": {"representation": "storage", "value": body_html}}
+    res = bc.api("PUT", f"/wiki/api/v2/pages/{page_id}", payload)
     return res["version"]["number"]
 
 

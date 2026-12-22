@@ -341,6 +341,8 @@ This is what the finished board does, and the decisions that shaped it. Use it a
 | 22 | Progress by track: In scope is split into three columns, "as of 1 Dec" (created before the cut-off), "added after 1 Dec" (created on or after it) and "In scope (Total)"; the same split is in the by-tool table. The cut-off is the single `NEW_FROM` setting |
 | 23 | Progress by track: a last column, "Blocking Defects", counts distinct open Bug issues linked by a `Blocks` link from the blocked in-scope test cases (other link types such as Relates or Bonfire Testing are not counted). It links to those bugs in Jira |
 | 24 | New section at the end of the product sections: "All products: test cases automated per person", one table with weeks in rows and people in columns, summed across Monarch and iQuote and across Playwright and TestComplete. Rows and totals follow the same rules as the product tables, and the Total row equals the sum of the four product tables |
+| 25 | Progress by track: a "% automated" column sits after Automated. It is Automated divided by In scope (Total), to one decimal place, for All / Total, Monarch and iQuote |
+| 26 | Progress by track, by-tool table: a "% automated" column sits after Automated, using the same rule for each product and tool (tool Automated divided by tool In scope (Total)) |
 
 ---
 
