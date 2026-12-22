@@ -1,0 +1,419 @@
+MONARCH	MONARCH-61180	Service Request	Open	P4	2026-12-22		Component	[SF-00455943]  Progress Program Files - Monarch Standard Reports for SQL Conversion	new
+MONARCH	MONARCH-61179	Custom Programming Request	Ready for Development	P2	2026-12-21		Accounts Payable;Monarch	[SF-00455081]  Too many characters" error when closing Positive Pay ("Other") AP payment batch	indeterminate
+MONARCH	MONARCH-61168	Service Request	Closed	P4	2026-12-21	Withdrawn	Component	[SF-00456288]  test please ignore	done
+MONARCH	MONARCH-61146	Service Request	Open	P4	2026-12-18		Component	[SF-00454758]  Copy location codes and milestone dates across subs	new
+MONARCH	MONARCH-61145	Service Request	Open	P4	2026-12-18		Component	[SF-00454756]  Cascade ship-by date changes to all subs and ship-to lines	new
+MONARCH	MONARCH-61144	Service Request	Open	P4	2026-12-18		Component	[SF-00454757]  Copy ship-to lines across subs	new
+MONARCH	MONARCH-61143	Service Request	Open	P2	2026-12-18		Component	[SF-00452930]  Booklet showing up Monarch jobs	new
+MONARCH	MONARCH-61142	Service Request	Open	P4	2026-12-18		Component	[SF-00454057]  Gateway Change Not Merged Correctly - AP Invoice Command Reusing Reference Number	new
+MONARCH	MONARCH-61127	Bug	Acceptance Testing	P2	2026-12-17		Component	[SF-00454298]  Customer Credits and Deposits Missing from Cash Receipts	indeterminate
+MONARCH	MONARCH-61126	Service Request	Open	P2	2026-12-17		Component	[SF-00455507]  Monarch Modernization - Text Contains  Look Up	new
+MONARCH	MONARCH-61125	Service Request	Open	P2	2026-12-17		Component	[SF-00449119]  Monarch Modernization - Customer Name Look Up	new
+MONARCH	MONARCH-61102	Service Request	Closed	P4	2026-12-16	Withdrawn	Component	[SF-00455004]  test please ignore	done
+MONARCH	MONARCH-61090	Service Request	Open	P3	2026-12-16		Component	[SF-00454758]  Copy location codes and milestone dates across subs	new
+MONARCH	MONARCH-61089	Service Request	Open	P3	2026-12-16		Component	[SF-00454757]  Copy ship-to lines across subs	new
+MONARCH	MONARCH-61088	Service Request	Open	P3	2026-12-16		Component	[SF-00454756]  Cascade ship-by date changes to all subs and ship-to lines	new
+MONARCH	MONARCH-61065	Service Request	Open	P2	2026-12-16		Component	[SF-00452930]  Booklet showing up Monarch jobs	new
+MONARCH	MONARCH-61009	Service Request	Blocked	P1	2026-12-14		Component	[SF-00454057]  Gateway Change Not Merged Correctly - AP Invoice Command Reusing Reference Number	indeterminate
+MONARCH	MONARCH-60946	Bug	Closed	P2	2026-12-11	Done	Component	[SF-00451746]  Data Correction PO Costing Receipt Quantity	done
+MONARCH	MONARCH-60942	Service Request	Closed	P4	2026-12-11	Withdrawn	Component	[SF-00452948]  IIS Vulerablities exposed and how it affects our apps and servers	done
+MONARCH	MONARCH-60930	Service Request	In Progress	P1	2026-12-10		Component	[SF-00452709]  Monarch 14.1 Suite - FoundationService will not install on Win2022 Server with .NET3.5 and .NET4.8	indeterminate
+MONARCH	MONARCH-60844	Bug	Ready for QA	P1	2026-12-08			Walsworth > Planner Monarch sending Inactive \ deletes in sync. 	indeterminate
+MONARCH	MONARCH-60842	Service Request	Open	P4	2026-12-08		Component	[SF-00331167]  1453375 E-Rechnung	new
+MONARCH	MONARCH-60835	Service Request	Open	P4	2026-12-07		Component	[SF-00450799]  General Ledger Detail Report - Output Excel Bug	new
+MONARCH	MONARCH-60832	Bug	Closed	P4	2026-12-07	No Fix	Component	[SF-00450718]  test please ignore	done
+MONARCH	MONARCH-60831	Service Request	Open	P4	2026-12-07		Component	[SF-00450342]  eCRM responding with "An unexpected error. Please click here to go back to home page."	new
+MONARCH	MONARCH-60830	Service Request	In Progress	P4	2026-12-07		Component	[SF-00448016]  Inventory by Bin Location Report running differently than before	indeterminate
+MONARCH	MONARCH-60829	Service Request	Open	P2	2026-12-07		Component	[SF-00449554]  Material Director pick request for parts not being created for the work center swingarm inserter #1 from H & H Affixing	new
+MONARCH	MONARCH-60828	Bug	Ready for QA	P2	2026-12-07		Component	[SF-00449295]  Closed Job 262834 incorrectly shows as 'Open'	indeterminate
+MONARCH	MONARCH-60827	Service Request	Closed	P4	2026-12-07	Withdrawn	Component	[SF-00449666]  Need Hotfix 24.2.1.1.88 in Suite 14.1 Monarch 25.2	done
+MONARCH	MONARCH-60811	Service Request	Closed	P4	2026-12-04	Duplicate	Component	[SF-00450342]  eCRM responding with "An unexpected error. Please click here to go back to home page."	done
+MONARCH	MONARCH-60810	Service Request	Closed	P4	2026-12-04	Duplicate	Component	[SF-00448016]  Inventory by Bin Location Report running differently than before	done
+MONARCH	MONARCH-60809	Service Request	Closed	P4	2026-12-04	Duplicate	Component	[SF-00449295]  Closed Job 262834 incorrectly shows as 'Open'	done
+MONARCH	MONARCH-60808	Service Request	Closed	P4	2026-12-04	Duplicate	Component	[SF-00448770]  test for jira link	done
+MONARCH	MONARCH-60807	Service Request	Closed	High	2026-12-04	Duplicate	Component	[SF-00450342]  eCRM responding with "An unexpected error. Please click here to go back to home page."	done
+MONARCH	MONARCH-60781	Service Request	Closed	P4	2026-12-04	Duplicate	Component	[SF-00448016]  Inventory by Bin Location Report running differently than before	done
+MONARCH	MONARCH-60771	Service Request	Closed	High	2026-12-03	Duplicate	Component	[SF-00449295]  Closed Job 262834 incorrectly shows as 'Open'	done
+MONARCH	MONARCH-60770	Service Request	Closed	P2	2026-12-03	Duplicate	Component	[SF-00449554]  Material Director pick request for parts not being created for the work center swingarm inserter #1 from H & H Affixing	done
+MONARCH	MONARCH-60769	Service Request	Closed	P2	2026-12-03	Duplicate	Component	[SF-00449666]  Need Hotfix 24.2.1.1.88 in Suite 14.1 Monarch 25.2	done
+MONARCH	MONARCH-60768	Bug	Ready for QA	P1	2026-12-03		Component	[SF-00445903]  Service Request Schedule board pushing the dates out to Jan 2027	indeterminate
+MONARCH	MONARCH-60765	Bug	Closed	P4	2026-12-02	No Fix	Component	[SF-00449358]  test by cai support	done
+MONARCH	MONARCH-60764	Service Request	Closed	Highest	2026-12-02	Completed	Component	[SF-00449168]  Modernization won't serve on SSL after reinstall	done
+MONARCH	MONARCH-60717	Service Request	Closed	P4	2026-12-01	Duplicate	Component	[SF-00448770]  test for jira link	done
+MONARCH	MONARCH-60691	Service Request	Open	P4	2026-11-30		Component	[SF-a0Ug100000QdkTp]  AR Invoice Tax Service Error - Mail File Invoices Not Processing for Sales Tax	new
+MONARCH	MONARCH-60669	Bug	Closed	P2	2026-11-26	Done	Component	The Monarch GL Detail report (Detalle de libro mayor) displays questions marks error 23.2	done
+MONARCH	MONARCH-60637	Service Request	Closed	P2	2026-11-25	Done	Component	[SF-a0Ug100000QHGas]  Data Correction - AR Aging Report	done
+MONARCH	MONARCH-57220	Service Request	Closed	P2	2026-11-22	Done	Component	[SF-a0Ug100000POGbV]  Data Correction apinvpay	done
+MONARCH	MONARCH-57185	Service Request	Closed	P4	2026-11-18	Duplicate	Component	[SF-a0Ug100000POGbV]  Data Correction apinvpay	done
+MONARCH	MONARCH-57184	Service Request	Closed	P2	2026-11-18	Done	Component	 Monarch Finished Goods inventory synchronization issue – FG Job 53716	done
+MONARCH	MONARCH-57183	Bug	Ready for QA	P2	2026-11-18		Component	 Data Correction apinvpay	indeterminate
+MONARCH	MONARCH-56838	Service Request	Closed	P4	2026-11-17	Withdrawn	Component	[SF-a0Ug100000PFnI9]  Testing Jira integration	done
+MONARCH	MONARCH-56460	Service Request	Closed	P4	2026-11-14	Done	Component	[SF-a0Ug100000OkoX4]  SDS XML files not being ingested properly new addition to the 451 SDS Option	done
+MONARCH	MONARCH-56459	Service Request	Open	P4	2026-11-14		Component	[SF-a0Ug100000Ojgbj]  Cleaning out old Reason codes	new
+MONARCH	MONARCH-56458	Service Request	Open	P2	2026-11-14		Component	[SF-a0Ug100000ORQlR]  Gateway API - Job Ship To Command - Waybill Number Does Not Match Monarch UI	new
+MONARCH	MONARCH-56455	Service Request	Closed	P4	2026-11-14	Duplicate	Component	[SF-a0Ug100000Ojgbj]  Cleaning out old Reason codes	done
+MONARCH	MONARCH-56452	Bug	Closed	P2	2026-11-13	Done	Foundation: Shop Floor	Monarch SFDC Web	done
+MONARCH	MONARCH-56451	Service Request	Ready for Development	P4	2026-11-13		Component	[SF-a0Ug100000OkoX4]  SDS XML files not being ingested properly new addition to the 451 SDS Option	indeterminate
+MONARCH	MONARCH-56450	Service Request	Closed	P4	2026-11-13	Duplicate	Component	[SF-a0Ug100000Ojgbj]  Cleaning out old Reason codes	done
+MONARCH	MONARCH-56425	Service Request	Open	P4	2026-11-11		Component	[SF-a0Ug100000ORQlR]  Gateway API - Job Ship To Command - Waybill Number Does Not Match Monarch UI	new
+MONARCH	MONARCH-56405	Service Request	Closed	P2	2026-11-10	Done	Component	[SF-a0Ug100000OMbSv]  Changes to Job Management Ship to Data in 25.1.1.1	done
+MONARCH	MONARCH-56394	Bug	Closed	P3	2026-11-10	Done	Component	[SF-a0Ug100000ODn1t]  Monarch Web/Classic - Unable to switch companies	done
+MONARCH	MONARCH-56389	Custom Programming Request	Ready for Development	P2	2026-11-09		Component	A Valid Routing code is popping up in AP payments	indeterminate
+MONARCH	MONARCH-56388	Bug	Ready for QA	P2	2026-11-08		Component	ItemMonitor Usage - Fixing Additional Monarch Transactional Issues ID 20 Twin Cities	indeterminate
+MONARCH	MONARCH-56387	Service Request	Closed	P2	2026-11-08	Fixed	Component	IRP - QR Code retrieve error	done
+MONARCH	MONARCH-56386	Service Request	Closed	P2	2026-11-08	Done	Component	Data Correction CashRecTran	done
+MONARCH	MONARCH-56385	Bug	Ready for QA	P2	2026-11-06		Component	[SF-a0Ug100000NolXx]  ItemMonitor Usage - Fixing Additional Monarch Transactional Issues ID 20 Twin Cities	indeterminate
+MONARCH	MONARCH-56291	Bug	Closed	P2	2026-11-03	Done		Data Correction AR Aging Report	done
+MONARCH	MONARCH-56289	Service Request	Open	P2	2026-11-03		Component	[SF-a0Ug100000N5hTh]  New server setup	new
+MONARCH	MONARCH-56288	Service Request	Closed	P2	2026-11-03	Done	Component	[SF-a0Ug100000MqeOA]  Request to Remove Ghost AP Entry (CGINC) Causing Duplicate SOX Reporting	done
+MONARCH	MONARCH-56273	Service Request	Closed	P2	2026-11-02	Duplicate	Component	[SF-a0Ug100000N5hTh]  New server setup	done
+MONARCH	MONARCH-56181	Bug	Closed	P2	2026-10-30	Done	Component	[SF-a0Ug100000MqeOA]  Request to Remove Ghost AP Entry (CGINC) Causing Duplicate SOX Reporting	done
+MONARCH	MONARCH-56160	Service Request	Open	P3	2026-10-29		Component	[SF-a0Ug100000Mg5Zh]  Upgrade test system to Suite 14.1	new
+MONARCH	MONARCH-56158	Bug	Closed	P2	2026-10-29	Done	Component	[SF-a0Ug100000Mdgif]  Cost and QTY Discrepency - Formularios - Oct 2026	done
+MONARCH	MONARCH-56122	Service Request	Closed	P2	2026-10-28	Done	Component	[SF-a0Ug100000MUd45]  Need Signed .dll Files for Monarch	done
+MONARCH	MONARCH-56120	Service Request	Support Unblocked	P2	2026-10-28		Component	[SF-a0Ug100000MSmcv]  1453091 Monarch Estimating Logic Issue	indeterminate
+MONARCH	MONARCH-56106	Bug	Closed	P1	2026-10-27	Done		Custom Broker for Printable is getting duplicate key error. The errors are attached in the doc 	done
+MONARCH	MONARCH-56105	Service Request	Open	P3	2026-10-27		Component	[SF-a0Ug100000MK3zb]  1450439 Value Error in Estimating	new
+MONARCH	MONARCH-56089	Service Request	Closed	P2	2026-10-27	Done	Component	Item On Hand Issues Monarch UI vs GL	done
+MONARCH	MONARCH-56067	Service Request	Closed	P1	2026-10-23	Done	Foundation: Integration	Error in Jobshipto Update	done
+MONARCH	MONARCH-56035	Bug	Ready for QA	P2	2026-10-22		Component	[SF-a0Ug100000LeEBR]  Getting error message when extracting a Query	indeterminate
+MONARCH	MONARCH-55992	Service Request	Closed	P2	2026-10-21	Done	Component	[SF-a0Ug100000LVyWt]  1453008 Cannot close jobs due to multiple reasons	done
+MONARCH	MONARCH-55860	Bug	Closed	P2	2026-10-16	Done	Foundation: Accounting	Data Correction Not able to close FG Job #228661 FG1 due to having a negative cost on hand message	done
+MONARCH	MONARCH-55807	Bug	Closed	P2	2026-10-13	Done	Foundation: Job Management	Data correction Sub jobs being created as not active	done
+MONARCH	MONARCH-55805	Bug	Closed	P2	2026-10-13	Done	Foundation	Data Correction AC Unassigned Shift Dates Employee 1378 / 1427 / 71 / 94 for 10/8/26	done
+MONARCH	MONARCH-55803	Custom Programming Request	Ready for Development	P2	2026-10-13		Foundation	SDS Taylor - Roundtable deployment for Monarch Version 25.2 upgrade	indeterminate
+MONARCH	MONARCH-55771	Service Request	Blocked	P3	2026-10-09		Foundation	Monarch Performance Issues	indeterminate
+MONARCH	MONARCH-55553	Bug	Closed	P2	2026-10-06	Done	Foundation	Data Correction  item PST00005 not is sync with the general data page and Audit report and valuation report	done
+MONARCH	MONARCH-55551	Bug	Closed	P2	2026-10-06	Done	Gateway	MaterialUsageTran Command - Not Parsing Actual Time Correctly from API	done
+MONARCH	MONARCH-55550	Design Flaw	Open	P4	2026-10-06		Foundation	New SFDC requires a password	new
+MONARCH	MONARCH-55549	Custom Programming Request	Awaiting Approval	P2	2026-10-06		Gateway	SDS Imagine:  Monarch API - Support FG Shipment Transactions Custom Quote	new
+MONARCH	MONARCH-55241	Bug	Closed	P2	2026-10-02	Done	Foundation	Data Correction FGinvTran	done
+MONARCH	MONARCH-55239	Bug	Closed	P2	2026-10-02	Done	Foundation	AR Tax-File Attachment Skipped (Wrong Taxes Calculated)	done
+MONARCH	MONARCH-55220	Bug	Closed	P2	2026-09-30	Done	Foundation: Job Management	SDS Veritiv - Bug since upgrading PF4D due date not being updated	done
+MONARCH	MONARCH-55219	Service Request	Closed	P2	2026-09-30	Done	Foundation	RRD - Please deliver the September patch release for Suite 13.1 and 14.0	done
+MONARCH	MONARCH-55218	Bug	Closed	P2	2026-09-30	Done	Foundation	Data correction Orders with duplicated Pulltickets on Order header	done
+MONARCH	MONARCH-55203	Custom Programming Request	Awaiting Approval	P2	2026-09-29		Foundation	SDS Graphcom - Quote to Update CustAttachments Table 10000 Records	new
+MONARCH	MONARCH-55114	Bug	Closed	P2	2026-09-25	No Fix	Integration	AC4D: Wrong RunQueue Form Description - Completely Different Jobs/Sub/Customer	done
+MONARCH	MONARCH-55113	Service Request	Closed	P2	2026-09-25	No Change Required	Gateway	Monarch Gateway API issue after 14.0 Upgrade	done
+MONARCH	MONARCH-55096	Bug	Closed	P2	2026-09-24	Done	Foundation	Maple Press - Bug 14.0 Upgrade Testing - Accounting Amer Express payment Other and Wire	done
+MONARCH	MONARCH-55095	Custom Programming Request	Closed	P2	2026-09-24	Done	Foundation	SDS JohnsByrne - questions or custom change Ach issues	done
+MONARCH	MONARCH-55093	Bug	Closed	P2	2026-09-24	Done	Foundation	Material Director - Lookup search doesn't apply globally beyond the first page.	done
+MONARCH	MONARCH-55069	Bug	Closed	P2	2026-09-24	Done	Foundation	Service Request Table rftagprint not populated with Lot Number	done
+MONARCH	MONARCH-55067	Bug	Closed	P2	2026-09-23	Done	Foundation	JM Job Close Error	done
+MONARCH	MONARCH-55066	Bug	Closed	P2	2026-09-23	Done	Foundation	Data Correction invreceipttran Table Two Items	done
+MONARCH	MONARCH-55007	Service Request	Open	P2	2026-09-17		Integration	Service Request Monarch - PrintStream integration points	new
+MONARCH	MONARCH-54995	Bug	Closed	P2	2026-09-17	Done	Foundation	Monarch P.O. Modernization > PF4D Task ID not getting retained after selection	done
+MONARCH	MONARCH-54994	Custom Programming Request	Closed	P2	2026-09-16	Done	Foundation	DG3 - We no longer require Monarch Customization JIRA #17028 Job Estimate Price Setup Charge	done
+MONARCH	MONARCH-54993	Bug	Closed	P2	2026-09-16	Done	Foundation	Bug Orders Shipped in PrintStream showing Shipped in Monarch but cannot pull up the order header in Monarch	done
+MONARCH	MONARCH-54891	Custom Programming Request	Awaiting Approval	P3	2026-09-14		Foundation	SDS Plasticard - Auto Email Update SDS MONARCH-25480 AR Invoice Email Change	new
+MONARCH	MONARCH-54804	Bug	Closed	P2	2026-09-10	Done	Foundation	SCS Imagine - Finished Goods Credit & Rebill Workflow - Bugs	done
+MONARCH	MONARCH-54801	Bug	Closed	P2	2026-09-10	Done	Foundation	BUG Wide format Estimating Hanging on Printing Wizard clone of case #01301949	done
+MONARCH	MONARCH-54796	Bug	Closed	P2	2026-09-10	Done	Foundation: Shop Floor	EA Shop Floor Data Collection	done
+MONARCH	MONARCH-54735	Custom Programming Request	Awaiting Approval	P4	2026-09-10		Foundation	SDS Imagine Enhancement - Items Browse screen	new
+MONARCH	MONARCH-54685	Bug	Closed	P2	2026-09-08	Done	Foundation	Data Correction Shipped in PrintStream showing Shipped in Monarch but cannot pull up the order header in Monarch	done
+MONARCH	MONARCH-54683	Bug	Closed	P2	2026-09-08	Fixed	Foundation	Missing Final Part Skids from AutoCount - Delivery / Product Index Issue	done
+MONARCH	MONARCH-54674	Bug	Closed	P2	2026-09-08	Done	Foundation	Customer Credit Check Calculating Incorrectly - Open Jobs Missing From Query	done
+MONARCH	MONARCH-54672	Bug	Closed	P2	2026-09-08	Done	Foundation	Data Correction Items General Data does not match the inventory audit or the inventory valuation report.	done
+MONARCH	MONARCH-54532	Bug	Closed	P2	2026-09-04	Done	Foundation	Data Correction Job close error message transfer in Progress	done
+MONARCH	MONARCH-54531	Service Request	Blocked	P2	2026-09-04		Foundation: Job Management	user session crashes using diagram links editing a field with the wrench- why?	indeterminate
+MONARCH	MONARCH-54530	Bug	Closed	P2	2026-09-04	Duplicate	Foundation	Data Correction ARItem and ARInvoiceJob Tables	done
+MONARCH	MONARCH-54529	Bug	Closed	P2	2026-09-04	Done	Foundation	Data Correction ARItem and ARInvoiceJob Tables	done
+MONARCH	MONARCH-54507	Bug	Closed	P2	2026-09-03	Done	Gateway	Bug Monarch API error changing FG order header	done
+MONARCH	MONARCH-54502	Bug	Closed	P2	2026-09-03	Done	Foundation	Sub Jobs being automatically Closed when using Job Copy function NO JCT Record available	done
+MONARCH	MONARCH-54491	Service Request	Blocked	P3	2026-09-03		Foundation	We need the script Daniello created a workbench widget for us a while ago.	indeterminate
+MONARCH	MONARCH-54474	Bug	Closed	P2	2026-09-02	Done	Foundation	Data Correction ARItem Table Cust 51768	done
+MONARCH	MONARCH-54465	Bug	Closed	P2	2026-09-02	Done	Foundation	BUG Monarch Data Correction Needed - Proforma Summary Line Dupe on ARInvoiceJob	done
+MONARCH	MONARCH-54464	Bug	Closed	P2	2026-09-01	Done	Foundation	Bug Inventory not loading the Edit screen in Modernization for any item	done
+MONARCH	MONARCH-54463	Bug	Closed	P2	2026-09-01	Done	Foundation	Data Correction InventoryItem - 45osenvs-m	done
+MONARCH	MONARCH-54446	Bug	Closed	P2	2026-08-31	Done	Foundation	data Correction Sub Jobs not open * No JCT record available (91)	done
+MONARCH	MONARCH-54443	Bug	Closed	P2	2026-08-31	Done	Foundation	Data Correction InventoryItem - 6INK-T360-MAGEN	done
+MONARCH	MONARCH-54433	Service Request	Open	P2	2026-08-28		Foundation: System Admin	Service Request Remove from tenant form Teams meeting with EPS support	new
+MONARCH	MONARCH-54426	Bug	Acceptance Testing	P2	2026-08-27		Foundation	JM Material Transaction Batch Defects	indeterminate
+MONARCH	MONARCH-54409	Service Request	Closed	P4	2026-08-26	Done	Foundation: Integration	Need util compiled for 25.1 and 25.2 to turn off Printstream integration	done
+MONARCH	MONARCH-54406	Bug	Closed	P2	2026-08-26	Done	Foundation	BUG Material Director Tags available but cannot pick them in material director 00036952	done
+MONARCH	MONARCH-54405	Bug	Closed	P2	2026-08-25	Done	Foundation	Monarch > PF4D NotifyProductionOrder BODError in XML document (1, 871)	done
+MONARCH	MONARCH-54404	Bug	Acceptance Testing	P2	2026-08-25		Foundation	[Waiting Input] Bug Material Director / Modernization Date Requested & Time Requested Not Correct	indeterminate
+MONARCH	MONARCH-54401	Service Request	Closed	P3	2026-08-25	Withdrawn	Gateway	Monarch Gateway UI issues in test after Suite 14.0 and 14.1 Upgrades	done
+MONARCH	MONARCH-54302	Bug	Closed	P2	2026-08-24	Done	Foundation	Data Correction matlusagetran	done
+MONARCH	MONARCH-54258	Custom Programming Request	Closed	P2	2026-08-24	Done	Foundation	SDS Walsworth - Need to add Patch 2 to Suite 12.1 in PROD environment	done
+MONARCH	MONARCH-54224	Bug	Closed	P2	2026-08-21	Done	Foundation	Job Ship-To - Can Not Modify Actual/Requested Quantity	done
+MONARCH	MONARCH-54223	Bug	Closed	P2	2026-08-21	Done	Foundation	Data Correction salestran Table - AR FG Invoices - No SalesTran Record Was Created	done
+MONARCH	MONARCH-54206	Bug	Closed	P2	2026-08-20	Done	Foundation: Job Management	Bug Production Exceptions still happening with No Press Connector trans record (91)	done
+MONARCH	MONARCH-54203	Bug	Closed	P2	2026-08-20	Withdrawn	Foundation	BUG Bar Code Not Printing Correctly Skid Tickets from Material Director / Modernization	done
+MONARCH	MONARCH-54200	Service Request	Open	P2	2026-08-20		Foundation	New Entity creation	new
+MONARCH	MONARCH-54199	Custom Programming Request	Ready for Development	P2	2026-08-20		Foundation: System/General	SDS Paarl - Upgraded from 13.1 to 25.1 on test Monarch - functionality missing (or hidden?) in new version, from old version	indeterminate
+MONARCH	MONARCH-54192	Bug	Returned for Rework	P2	2026-08-19		Foundation	Issue with Autofolder (our own code) after upgrade from 22.2 to 25.1	indeterminate
+MONARCH	MONARCH-54189	Service Request	Closed	P2	2026-08-19	Done	Foundation	Service Request  Upgrade Utility Recompile for 14.0	done
+MONARCH	MONARCH-54177	Custom Programming Request	Awaiting Approval	P3	2026-08-19		Foundation	SDS Graphcom - Items to Receive - Bulk Cleanup of Old Unresolved Entries	new
+MONARCH	MONARCH-54131	Bug	Closed	P2	2026-08-17	Done	Foundation	BUG stock and materials line is in the sub-segment gets removed with estimate update	done
+MONARCH	MONARCH-54127	Custom Programming Request	Closed	P2	2026-08-17	Won't Do	Foundation	SDS Washington State - quote Monarch items update query for 450 items to Market Store Front	done
+MONARCH	MONARCH-54123	Bug	Closed	P2	2026-08-14		Foundation	Inconsistency in FG Shipment Date - Cargraphics - 23.2	done
+MONARCH	MONARCH-54066	Service Request	Closed	P2	2026-08-13	Done	Integration	ACH NACHA File Validation Error with Chase Upload	done
+MONARCH	MONARCH-54065	Bug	Closed	P2	2026-08-13	Done	Foundation	Formularios - Items with Cost and Qty discrepancy with what appears in the inventory valuation report - 23.2.1	done
+MONARCH	MONARCH-54053	Custom Programming Request	Awaiting Approval	P2	2026-08-13		Foundation	SDS MWI - SQL Query to gams1 database question.	new
+MONARCH	MONARCH-54048	Bug	Closed	P2	2026-08-12	Done	Foundation	Bug delay Purchase Order Line + PrintFlow Task Browse Dialog Needs Optimized Lookup	done
+MONARCH	MONARCH-54034	Bug	Closed	P1	2026-08-12	Done	Integration	Monarch / PrintStream Integration - FG Receipts XML's not gettign consumed in Monarch	done
+MONARCH	MONARCH-54033	Service Request	Closed	P2	2026-08-12	Done	Foundation	Monarch Vulnerable	done
+MONARCH	MONARCH-54032	Service Request	Closed	P4	2026-08-12	Done	Foundation: System/General	Monarch Foundation Source Code Request	done
+MONARCH	MONARCH-53790	Bug	Closed	P2	2026-08-06	Done	Foundation	Data Correction Inventory Valuation Vs Item	done
+MONARCH	MONARCH-53789	Bug	Ready for QA	P2	2026-08-06		Foundation	RF Inventory rec trans	indeterminate
+MONARCH	MONARCH-53768	Bug	Closed	P2	2026-08-04	Done	iQuote	iQuote to Monarch job synchronization issue, Monarch not returning MIS job ID	done
+MONARCH	MONARCH-53766	Bug	Closed	P3	2026-08-04	Done	Foundation	Estimated data from Iquote not populated on Monarch cost sheet	done
+MONARCH	MONARCH-53745	Bug	Closed	P2	2026-08-03	Done	Foundation	Data Correction AR Duplicate Invoice Issue	done
+MONARCH	MONARCH-53738	Service Request	Closed	P2	2026-08-01	No Fix	Foundation	Service request Tags not showing in Material Director since upgrade to 14.0	done
+MONARCH	MONARCH-53737	Service Request	Closed	P2	2026-07-31	Withdrawn	Foundation	PrintStream Monarch Broker error message after upgrading to 14.0	done
+MONARCH	MONARCH-53723	Bug	Closed	P2	2026-07-29	Done	Foundation	BUG Unable to to ship orders because of order lines missing in Monarch and Printstream High Priority	done
+MONARCH	MONARCH-53720	Bug	Closed	P2	2026-07-29	Fixed	Foundation	Data Correction InventoryItem	done
+MONARCH	MONARCH-53707	Bug	Closed	P2	2026-07-28	Withdrawn	Foundation	Automatic Mail Definition	done
+MONARCH	MONARCH-53701	Bug	Closed	P2	2026-07-28	Fixed	Foundation	data Correction User ID not on file in User File message displayed when accessing Purchase Orders	done
+MONARCH	MONARCH-53684	Service Request	Open	P2	2026-07-27		Foundation	SDS Kingery - Paycor Payroll Software Integration with Monarch	new
+MONARCH	MONARCH-53635	Bug	Closed	P2	2026-07-24	Done	Gateway	25.1.1.1 Monarch Gateway New Install for Progress Dataabase.	done
+MONARCH	MONARCH-53583	Bug	Closed	P2	2026-07-23	Done	Foundation	AR Invoices - Taxes Not Calculating	done
+MONARCH	MONARCH-53516	Service Request	Open	P2	2026-07-17		Foundation	This is the Monarch Jira that should have been create from eCRM jira EFISWCRM-2036	new
+MONARCH	MONARCH-53514	Bug	Closed	P2	2026-07-16	Done	Foundation	Root Cause_Job and Invoice Out of Balance [2077]	done
+MONARCH	MONARCH-53513	Bug	Closed	P2	2026-07-16	Done	Foundation	Monarch: Legacy jobs created via Scheduling Board do not display Task ID, Task Description, Form ID, or Form Description after PrintFlow 4D migration	done
+MONARCH	MONARCH-53512	Custom Programming Request	Closed	P3	2026-07-16	Done	Foundation: System/General	SDS Veritiv: 24.2.1.1 -25.1.1.1 Upgrade	done
+MONARCH	MONARCH-53509	Custom Programming Request	Closed	P2	2026-07-16	Done	Foundation	SDS PLI: 24.2.1.1 - 25.1.1.1 Upgrade	done
+MONARCH	MONARCH-53506	Bug	Closed	P2	2026-07-15	No Change Required	Foundation	iQ / Monarch Quantities Do Not Match	done
+MONARCH	MONARCH-53505	Service Request	Closed	P3	2026-07-15	Done	Foundation	AR Invoice Sales Tax Issue	done
+MONARCH	MONARCH-53504	Bug	Closed	P2	2026-07-15	Done	Foundation	[Waiting Input] Data correction Auto-Count Transaction showing in Employee Status Display not pulling into Monarch since 7/6	done
+MONARCH	MONARCH-53486	Bug	Closed	P2	2026-07-15	Done	Foundation: Accounting	IC Items Cost Adjustment	done
+MONARCH	MONARCH-53462	Bug	Ready for QA	P3	2026-07-13		Foundation	Material Transactions not updating the GL for the same item used in MD and Monarch for a no job material posting	indeterminate
+MONARCH	MONARCH-53461	Bug	Closed	P2	2026-07-13	Done	Gateway	Issue Processing an Order with FGOrder API 12.1 Suite post upgrade	done
+MONARCH	MONARCH-53459	Bug	Closed	P2	2026-07-13	No Fix	Foundation	Fix in v24.1, v24.2 and v25.1 CLONE - ** No AR Invoice Header record is available. (91)	done
+MONARCH	MONARCH-53428	Bug	Closed	P2	2026-07-11	Done		Adding deletion of old messages for Message Queue 	done
+MONARCH	MONARCH-53427	Bug	Closed	P2	2026-07-11	Done		Suite 14.0 Modernization Message Queue View XML 	done
+MONARCH	MONARCH-53401	Service Request	Closed	P3	2026-07-09	Done	Foundation	Need a SQL query	done
+MONARCH	MONARCH-53399	Bug	Closed	P2	2026-07-08	Done	Foundation	JM Job Planning Specs - Material Data Page Bug	done
+MONARCH	MONARCH-53398	Bug	Closed	P2	2026-07-08	Won't Fix	Foundation	BUG Modernization not honoring user must change password	done
+MONARCH	MONARCH-53383	Service Request	Closed	P2	2026-07-07	Done	Foundation: System/General	Service Request  Can't access Modernization Portal elastic search  error message at login	done
+MONARCH	MONARCH-53369	Bug	Closed	P2	2026-07-06	Done	Foundation	Data Correction MaterialUsageTran	done
+MONARCH	MONARCH-53368	Bug	Closed	P2	2026-07-06	Fixed	Foundation	Data Correction JobCloseTran	done
+MONARCH	MONARCH-53144	Service Request	Closed	P4	2026-07-03	Done	Core Entity API Integration	CLONE - The documentation for all API commands 	done
+MONARCH	MONARCH-53035	Bug	Closed	P2	2026-07-02	Done	Foundation	Data Correction Job Status to Open	done
+MONARCH	MONARCH-52984	Bug	Closed	P2	2026-07-02	Done		AC RunQ Form Desc should be trimmed to 50chars (As per progress code 12.1)	done
+MONARCH	MONARCH-52979	Bug	Closed	P2	2026-07-01	Done	Foundation	Data Correction Order #15635 shows on the item in Monarch but cannot pull it up in FG orders	done
+MONARCH	MONARCH-52915	Bug	Closed	P2	2026-07-01	Done	Foundation	BUG Material Director Printing Not working Record lock error	done
+MONARCH	MONARCH-52844	Custom Programming Request	Closed	P2	2026-06-30	Done	Foundation: Accounting	SDS Quote Oliver Printing SDS Case: 01264394 - ACH as a Payment Method with Email	done
+MONARCH	MONARCH-52840	Bug	Closed	P3	2026-06-29	Done	Foundation	Sub-segment addition re-orders other segments	done
+MONARCH	MONARCH-52839	Custom Programming Request	Closed	P2	2026-06-29	Done	Foundation	SDS Imagine - Long Running Queries after upgrade AR activity inquiry History button added	done
+MONARCH	MONARCH-52808	Bug	Closed	P2	2026-06-26	Withdrawn	Foundation	Monarch  ASBroker1  failing to process PF4D schedule release  BOD NotifySchedule	done
+MONARCH	MONARCH-52807	Bug	Closed	P2	2026-06-26	Done	Foundation	BUG AP - Adding Items to Pay for all suppliers and Due causes an error	done
+MONARCH	MONARCH-52806	Bug	Closed	P2	2026-06-26	Done	Foundation	BUG Can't do usages for tags in damaged bins after last update	done
+MONARCH	MONARCH-52770	Bug	Closed	P2	2026-06-25	Won't Fix	Monarch	Bug Material Transaction Import from Process Shipper  Still showing shipped items from back in 2024 through 2026	done
+MONARCH	MONARCH-52739	Bug	Closed	P2	2026-06-24	Done	Foundation	Data Correction Job and Invoice Out of Balance [2077]	done
+MONARCH	MONARCH-52737	Bug	Closed	P2	2026-06-24	Done	Foundation	Data Correction Accounts Receivable Tax Report	done
+MONARCH	MONARCH-52656	Bug	Closed	P2	2026-06-22	Done	Foundation	Zero on hand qty and different FG valuation - FG Items cost discrepancy	done
+MONARCH	MONARCH-52639	Bug	Closed	P2	2026-06-19	Done	Foundation	Data Correction InventoryItem Table - FG Items	done
+MONARCH	MONARCH-52583	Service Request	Closed	P2	2026-06-18	Done	Foundation	Company Acquisition	done
+MONARCH	MONARCH-52565	Bug	Closed	P3	2026-06-18	Done	Foundation	Bug Monarch importer Inventory Receipts Access Imports file for Inventory Receipts	done
+MONARCH	MONARCH-52563	Bug	Closed	P2	2026-06-17	Done	Foundation	Data Correction - AR Invoice Currency Missing	done
+MONARCH	MONARCH-52550	Bug	Closed	P3	2026-06-16	Done	Foundation: Accounting	BUG Job close transactions in Monarch since upgrade to 13.1	done
+MONARCH	MONARCH-52549	Bug	Closed	P2	2026-06-16	Done	Foundation	Data Correction Inv Valuation imbalance due to apparent item deletion  (MV685M)	done
+MONARCH	MONARCH-52548	Custom Programming Request	Closed	P3	2026-06-16	Done	Foundation: System/General	SDS Repro: 17.1.1.1 - 24.2.1.1 Upgrade	done
+MONARCH	MONARCH-52536	Bug	Closed	P2	2026-06-15	Done	Foundation	Data Correction Cannot close batch due to Proof on Journal	done
+MONARCH	MONARCH-52535	Service Request	Closed	P2	2026-06-15	Withdrawn	Gateway	Messages in Gateway Still in New Status	done
+MONARCH	MONARCH-52534	Bug	Closed	P2	2026-06-15	Done	Foundation	AppServer Failures	done
+MONARCH	MONARCH-52529	Custom Programming Request	Closed	P2	2026-06-15	Done	Foundation: Integration	SDS Imagine - 11-30-26 - iQuote SCS 13.1 Earliest Start Date / Earliest Start Time	done
+MONARCH	MONARCH-52508	Service Request	Closed	P4	2026-06-11	No Change Required	Foundation: Shop Floor	Service Request Shop Floor Desktop App	done
+MONARCH	MONARCH-52507	Service Request	Closed	P2	2026-06-11	Done	Foundation	Monarch/Gateway Errors Auto-Count Material Transaction data not consumed 	done
+MONARCH	MONARCH-52499	Custom Programming Request	Closed	P2	2026-06-10	Won't Do	Foundation: Accounting	SDS Imagine: Request for Quote – Batch Invoice Date Update Functionality	done
+MONARCH	MONARCH-52484	Bug	Closed	P2	2026-06-08	Done	Foundation	TM - Postage Types - Postage Balance Report Defect	done
+MONARCH	MONARCH-52483	Bug	Closed	P2	2026-06-08	Done	Integration	iQuote/Monarch/AutoCount - Number Out Issues	done
+MONARCH	MONARCH-52449	Bug	Closed	P2	2026-06-04	Withdrawn	Foundation	Bug Damage workflow bug - Purch UofM not being honored	done
+MONARCH	MONARCH-52424	Bug	Closed	P2	2026-06-04	Done	Foundation	Data Correction InventoryItem	done
+MONARCH	MONARCH-52417	Bug	Blocked	P2	2026-06-03		Foundation: Purchasing	Long Running Query - PO Heading	indeterminate
+MONARCH	MONARCH-52413	Bug	Closed	P2	2026-06-03	Done	Foundation	Data Correction Posted Material transaction is not showing on the material data page but shows in closed transactions	done
+MONARCH	MONARCH-52412	Custom Programming Request	Closed	P2	2026-06-03	Done	Foundation: Accounting	SDS Imagine: 11-30-26 - 13.1 SCS - AP Payments Import via CSV	done
+MONARCH	MONARCH-52402	Bug	Closed	P2	2026-06-03	Done	Foundation	Damaged Bin Movement Stayed After Moving	done
+MONARCH	MONARCH-52400	Bug	Closed	P2	2026-06-02	Done	Foundation	Items with ZERO stock and  positive inventory valuation - Items cost discrepency	done
+MONARCH	MONARCH-52399	Custom Programming Request	Blocked	P3	2026-06-02		Foundation	SDS U of Alabama: Special Mail Event - Help Text Additional Data	indeterminate
+MONARCH	MONARCH-52398	Bug	Closed	P2	2026-06-02	Done	Foundation	Exchange Unit Price in job shipping class is still not being set when using the API	done
+MONARCH	MONARCH-52386	Bug	Closed	P2	2026-05-29	Done	Foundation	Data Correction GL Data	done
+MONARCH	MONARCH-52384	Bug	Closed	P2	2026-05-29	Done	Foundation	Data Correction apinvhdr	done
+MONARCH	MONARCH-52378	Bug	Closed	P2	2026-05-28	Done	Foundation	Orders stuck in MIS Processing clone of case #01424669	done
+MONARCH	MONARCH-52430	Bug	Closed	P2	2026-05-28	Specification Change		Integration Issue When Creating SubJobs When Using Form Creation Type of Create Forms for Main Process Group Repetition / Run with Sequence per Sub Job	done
+MONARCH	MONARCH-52377	Bug	Closed	P2	2026-05-27	Done	Foundation	Bug after applying hot fix   23.2.1.1.28	done
+MONARCH	MONARCH-52344	Service Request	In Progress	P2	2026-05-23		Foundation	Monarch Material Exception - Ambiguous Roll Usage Data	indeterminate
+MONARCH	MONARCH-52343	Bug	Closed	P2	2026-05-22	Done	Foundation: Accounting	Monarch rtf to pdf pdfconvert.exe Compile with .net 4.x	done
+MONARCH	MONARCH-52341	Custom Programming Request	Closed	P4	2026-05-22	Done	Workbench	SDS SPC - Request Monarch API would like to automate Production Transactions	done
+MONARCH	MONARCH-52332	Custom Programming Request	Closed	P4	2026-05-21	Done	Foundation	SDS DG3: 22.2.1.1 - 24.2.1.1 Upgrade	done
+MONARCH	MONARCH-52280	Service Request	Closed	P4	2026-05-19	Done	Foundation: Accounting	Automated account statements	done
+MONARCH	MONARCH-52278	Bug	Closed	P2	2026-05-19	Done	Foundation	Accounts Receivable Age Analysis Report Defect Output To Excel – Report Details tab Defect	done
+MONARCH	MONARCH-52265	Custom Programming Request	Closed	P3	2026-05-18	Done	Foundation	SDS CPI - Please remove the following customizations	done
+MONARCH	MONARCH-52264	Bug	Closed	P1	2026-05-18	Done	Foundation	SDS - Mitographers Customization not working after 13.1 SQL upgrade	done
+MONARCH	MONARCH-52219	Bug	Closed	P2	2026-05-14	Done	Foundation	Data Correction apinvpay Supplier 3372	done
+MONARCH	MONARCH-52218	Bug	Closed	P2	2026-05-14	Done	Foundation: Accounting	Data Correction AR Invoice - Duplicate Invoice  # 45669	done
+MONARCH	MONARCH-52188	Custom Programming Request	Closed	P4	2026-05-12	No Fix	Foundation: Fulfillment	SDS VG Reed - Quote Retire pre-built kit component item but maintain billOfMaterial list	done
+MONARCH	MONARCH-52169	Custom Programming Request	Awaiting Approval	P3	2026-05-11		Foundation	SDS DG3 - Quote NACHA Customization	new
+MONARCH	MONARCH-52118	Bug	Closed	P2	2026-05-07	Done	MaterialDirector;Modernization	SDS Imagine 12.1 -Damage class - Damage class is showing as Item ID when item moved to Damage bin for Adhoc(MD)	done
+MONARCH	MONARCH-52117	Service Request	Open	P4	2026-05-06		Foundation: System/General	DataModel hosting data dictionary not current suite23	new
+MONARCH	MONARCH-52114	Service Request	Closed	P3	2026-05-06	Done	Foundation	Monthly Monarch Release needs to be 12.1	done
+MONARCH	MONARCH-52104	Bug	Closed	P3	2026-05-05	Done	Foundation	SDS VG Reed - Service Request GUI fail-Item->pages->Additional Categories closes screen	done
+MONARCH	MONARCH-52090	Custom Programming Request	Closed	P2	2026-05-05	Done	Foundation: Accounting	SDS Imagine - Quote Cash Receipts Payment Application to Include Reference # Filter	done
+MONARCH	MONARCH-52089	Bug	Closed	P2	2026-05-04	Done	Foundation	Data Correction items shows reserved used for more than what was posted to the job	done
+MONARCH	MONARCH-52081	Bug	Closed	P2	2026-04-30	Done	Foundation: Purchasing	Bug Modernization Moving Requisitions to Purchase Orders not showing properly	done
+MONARCH	MONARCH-52074	Bug	Closed	P2	2026-04-29	Done	Foundation	Data Correction salestran and fginvtran	done
+MONARCH	MONARCH-52073	Service Request	Closed	P2	2026-04-29	Done	Foundation	Service request Importing production batches is hanging up at the end of the process	done
+MONARCH	MONARCH-52061	Custom Programming Request	Closed	P3	2026-04-28	Done	Foundation	SDS CPI: 18.2.1.1 - 24.2.1.1 Upgrade	done
+MONARCH	MONARCH-52060	Bug	Closed	P2	2026-04-28	Done	Foundation	Service request a Job Close for an FG Item BOS250 which posted negative costs	done
+MONARCH	MONARCH-52058	Custom Programming Request	Closed	P2	2026-04-28	Done	Foundation: Accounting	SDS Imagine: 12.1 / 13.1 - Additional Request for Override Note	done
+MONARCH	MONARCH-52002	Service Request	Closed	P2	2026-04-27	No Fix	Foundation	Merging estimates from Planner does not populate in Job cost report	done
+MONARCH	MONARCH-52001	Custom Programming Request	Closed	P2	2026-04-27	Done	Foundation	SDS Signature - Quote Time clock Monarch Shop Floor to prevent an employee from punching in.	done
+MONARCH	MONARCH-52000	Bug	Closed	P2	2026-04-27	Done	Foundation	Bug Monarch Accounts Receivable Activity Inquiry - Search Issues	done
+MONARCH	MONARCH-51997	Bug	Closed	P2	2026-04-27	Done	Foundation: System Admin	Bug Data Correction added test shipping class and cannot delete shipping class	done
+MONARCH	MONARCH-51994	Bug	Closed	P2	2026-04-27	Done	Foundation	Data Correction AR Invoice Due Date	done
+MONARCH	MONARCH-51991	Service Request	Closed	P2	2026-04-24	Done	Foundation	SDS JohnsByrne - Issue with ACH setup problem getting a message	done
+MONARCH	MONARCH-51961	Bug	Closed	P2	2026-04-23	Done	Foundation	Data Correction arinvheading Table	done
+MONARCH	MONARCH-51925	Bug	Closed	P2	2026-04-21	Done	Foundation	Data Correction FG Inventory issue with valuation report versus valuation report	done
+MONARCH	MONARCH-51924	Service Request	Closed	P2	2026-04-21	Done	Foundation	Oliver Test - Issues after 13.1 Upgrade  ( PF4D / Monarch Modernization)	done
+MONARCH	MONARCH-51904	Bug	Closed	P2	2026-04-20	Done	Gateway	Gateway Stopped Processing Transactions - Row does not exist in database yet	done
+MONARCH	MONARCH-51901	Bug	Closed	P2	2026-04-17	Done	Foundation	Data correction Employee Stuck in ShopFloor - AutoCount Source	done
+MONARCH	MONARCH-51900	Service Request	Closed	P2	2026-04-17	Done	Foundation: Job Management	Monarch Gateway Issues-Auto-Count Transactions are not updating back to Foundation	done
+MONARCH	MONARCH-51865	Bug	Closed	P2	2026-04-16	Done	Foundation	Data Correction InventoryItem	done
+MONARCH	MONARCH-51719	Bug	Closed	P2	2026-04-13	Withdrawn	eFlow	3rd Party Integration >  Process Customer Party Master new\edit customer behaviour	done
+MONARCH	MONARCH-51699	Bug	Closed	P2	2026-04-10	Done	Foundation	Bug Monarch Modernization Inventory Receipts no time stamp	done
+MONARCH	MONARCH-51698	Bug	Closed	P2	2026-04-10	Done	Foundation	AR Age Analysis Report Print Defect -	done
+MONARCH	MONARCH-51697	Bug	Closed	P2	2026-04-10	Withdrawn	Integration	Items - Modernization reserves are missing	done
+MONARCH	MONARCH-51642	Bug	Closed	P2	2026-04-09	Done	Foundation	Data Correction ARInvoiceHeading and ARInvoiceJob	done
+MONARCH	MONARCH-51639	Bug	Closed	P2	2026-04-09	Done	Foundation	Data Correction invreceiptdetail Table	done
+MONARCH	MONARCH-51578	Service Request	Closed	P2	2026-04-08	Cancelled	Foundation	Service Request Bar Codes do not scan for Material director on a windows printer	done
+MONARCH	MONARCH-51554	Bug	Closed	P4	2026-04-07	Done	Workbench	ConnectMe Chat in Modernization	done
+MONARCH	MONARCH-51545	Bug	Closed	P2	2026-04-06	Done	Foundation	Data Correction InvetoryItem Three Items	done
+MONARCH	MONARCH-51544	Service Request	Closed	P3	2026-04-06	Done	Workbench	Service Request Workbench Material Exception Widget Group By Error	done
+MONARCH	MONARCH-51540	Bug	Closed	P2	2026-04-06	Done	Foundation	Company Settings Module Access iQuote/iPlan Display Changes	done
+MONARCH	MONARCH-51513	Bug	Acceptance Testing	P2	2026-04-02		Foundation	MD Transaction Missing on matlusagedata Table	indeterminate
+MONARCH	MONARCH-51484	Bug	Closed	P2	2026-04-01	Done	Foundation	Data correction to zero out item VER_M0838	done
+MONARCH	MONARCH-51483	Bug	Closed	P3	2026-04-01	Done	Foundation	 Modernization - Purchasing - Would like to copy a po in an OPEN batch to another	done
+MONARCH	MONARCH-51482	Service Request	Closed	P4	2026-04-01	Done	Integration	Run Speed	done
+MONARCH	MONARCH-51425	Bug	Closed	P2	2026-03-31	Done	Integration	Error in Job Planning Specs w/iQuote jobNo out is 	done
+MONARCH	MONARCH-51424	Bug	Closed	P2	2026-03-31	Done	Foundation: Shop Floor	SDS CPI - Question regarding Customization TT 27253	done
+MONARCH	MONARCH-51420	Bug	Closed	P2	2026-03-31	Done	Foundation	Data Correction AR Activity not populating with data	done
+MONARCH	MONARCH-51412	Bug	Closed	P2	2026-03-31	Done	Foundation: Purchasing	Data correction Close old PO Requisitions old Case 01241748	done
+MONARCH	MONARCH-51411	Bug	Blocked	P2	2026-03-30		Foundation	Bug Long Running Query - Bin Location	indeterminate
+MONARCH	MONARCH-51410	Bug	Closed	P1	2026-03-30	No Fix	Foundation	Lockwait Timing Issue AppServer	done
+MONARCH	MONARCH-51403	Custom Programming Request	Open	P2	2026-03-27		Foundation	SDS Intellicor - Custom Tag option to 8.5 x 11	new
+MONARCH	MONARCH-51400	Bug	Closed	P2	2026-03-27	Done	Foundation	Data Correction Item RHL095C14850BL missing receipt detail	done
+MONARCH	MONARCH-51399	Bug	Closed	P2	2026-03-27	Done	Foundation	Net Quantity sending total inches  to job planning specifications instead of Net Pieces.	done
+MONARCH	MONARCH-51396	Bug	Closed	P2	2026-03-27	Fixed	Foundation	Data Correction ARInvoiceJob JOB #324044 Invoice #97681	done
+MONARCH	MONARCH-51393	Service Request	Closed	P2	2026-03-26	Withdrawn	Foundation: System/General	Saved View Not Staying	done
+MONARCH	MONARCH-51392	Service Request	Closed	P2	2026-03-26	Done	Integration	Monarch webspeed failing	done
+MONARCH	MONARCH-51390	Custom Programming Request	Closed	P3	2026-03-26	Done	Foundation	SDS Walsworth: 23.2.2.1 - 25.1.1.1 Upgrade	done
+MONARCH	MONARCH-51389	Service Request	Closed	P3	2026-03-25	No Fix	Foundation: Shop Floor	View iQuote job ticket from Shop Floor Browser	done
+MONARCH	MONARCH-51388	Design Flaw	Open	P2	2026-03-25		Foundation	Need the ability to associate skids to a shipment	new
+MONARCH	MONARCH-51385	Bug	Closed	P2	2026-03-24	Done	Foundation	Data Correction Item not in balance between Monarch and Printstream	done
+MONARCH	MONARCH-51384	Bug	Closed	P2	2026-03-24	Done	Foundation	** No AR Invoice Header record is available. (91)	done
+MONARCH	MONARCH-51383	Bug	Closed	P2	2026-03-24	Done	Foundation	Defect - SA Items Import- Cust-Item-ID Field Width	done
+MONARCH	MONARCH-51368	Custom Programming Request	Open	P2	2026-03-23		Foundation: System/General	SDS RRD: Roundtable Partner Site Request - Suite 15.1	new
+MONARCH	MONARCH-51367	Custom Programming Request	Open	P2	2026-03-23		Foundation: System/General	SDS RRD: Roundtable Partner Site Request - Suite 15.0	new
+MONARCH	MONARCH-51366	Custom Programming Request	In Progress	P2	2026-03-23		Foundation: System/General	SDS RRD: Roundtable Partner Site Request - Suite 14.1	indeterminate
+MONARCH	MONARCH-51365	Service Request	Closed	P2	2026-03-23	Done	Foundation: System/General	RRD: Roundtable Partner Site Request - Suite 14.0	done
+MONARCH	MONARCH-51364	Bug	Closed	P1	2026-03-23	Done	Gateway	Gateway Not Processing All Incoming Messages	done
+MONARCH	MONARCH-51353	Bug	Closed	P2	2026-03-20	No Fix	Foundation: Integration	Missing Many Forms from iQuote Job -> Monarch	done
+MONARCH	MONARCH-51348	Bug	Closed	P2	2026-03-19	Fixed	Foundation	AR Invoice VAT Discrepancy on Customer Account	done
+MONARCH	MONARCH-51346	Service Request	Closed	P2	2026-03-19	Fixed	Foundation	SDS Item Contract Price Update util	done
+MONARCH	MONARCH-51334	Bug	Closed	P2	2026-03-18	Fixed	Foundation	Data Correction Item RHL095C14850BL entered with spaces	done
+MONARCH	MONARCH-51333	Bug	Closed	P2	2026-03-18	Done	Foundation	Data Correction InventoryItem Table	done
+MONARCH	MONARCH-51332	Service Request	Closed	P2	2026-03-18	Done	Foundation: Integration	Service Request SQL SCS issue with Suite 13.0 upgrade	done
+MONARCH	MONARCH-51307	Bug	Closed	P2	2026-03-17	Fixed	Foundation	Data Correction arinvsalesdist Table	done
+MONARCH	MONARCH-51284	Bug	Closed	P2	2026-03-16	Fixed	Foundation	SDS Grandville - Bug Unable to close batch due to question marks in debit column	done
+MONARCH	MONARCH-51283	Bug	Closed	P2	2026-03-16	Fixed	Foundation	Data Correction 71509 Order not in Monarch can we add header and lines	done
+MONARCH	MONARCH-51267	Service Request	Open	P3	2026-03-13		Planner	Planner Dates Not Changing it Test Environment with iQuote	new
+MONARCH	MONARCH-51266	Bug	Ready for QA	P2	2026-03-13		Foundation	Gateway AppServer Failed - No Messaging Syncing Between iQ, Monarch, API	indeterminate
+MONARCH	MONARCH-51262	Bug	Closed	P2	2026-03-12	Done	Foundation	Data Correction apinvpay	done
+MONARCH	MONARCH-51261	Bug	Closed	P2	2026-03-12	Fixed	Foundation: Accounting	PrintFlow error when closing jobs but not using PrintFlow	done
+MONARCH	MONARCH-51259	Service Request	Closed	P2	2026-03-11	Done	Foundation	Service request Assign Auto count Entries to a batch	done
+MONARCH	MONARCH-51258	Bug	Closed	P2	2026-03-11	Fixed	Foundation	Data Correction ARInvoiceJob Table Four Jobs	done
+MONARCH	MONARCH-51257	Bug	Closed	P2	2026-03-11	Done	Foundation	c:\temp folder on Monarch server - xml files	done
+MONARCH	MONARCH-51256	Bug	Closed	P2	2026-03-11	Done	Foundation	Message Queue & Large Sequence Table Not Clearing	done
+MONARCH	MONARCH-51253	Bug	Closed	P2	2026-03-10	Done	Foundation: Fulfillment	Bug Finished goods shipments that are invoiced still showing shipped status	done
+MONARCH	MONARCH-51252	Bug	Closed	P2	2026-03-10	Fixed	Foundation	Data Correction InventoryItem Table	done
+MONARCH	MONARCH-51251	Bug	Closed	P2	2026-03-10	Done	Foundation	Service request NoHistoryMonarchSuppliersGeneralData after upgrade to 13.1	done
+MONARCH	MONARCH-51249	Bug	Closed	P2	2026-03-10	Done	Foundation: Job Management	Resource Record Cannot be Found in Monarch	done
+MONARCH	MONARCH-51245	Bug	Closed	P3	2026-03-10	Done	Foundation	Bug Estimating Stock $ changes from overwritten 100 weight to 1000 weight	done
+MONARCH	MONARCH-51213	Bug	Closed	P1	2026-03-09	Done	Foundation	12.1 - MO Schedule Not Reflecting in Monarch after PrintFlow Releases TXT	done
+MONARCH	MONARCH-51198	Service Request	Closed	P2	2026-03-06	Done	Foundation: Purchasing	Service request Modernization keeps losing purchase orders	done
+MONARCH	MONARCH-51196	Bug	Closed	P2	2026-03-06	Fixed	Foundation: Integration	Imagine AP API workflow: 12.1 AP API - Reference Number Logic Too Restrictive	done
+MONARCH	MONARCH-51195	Service Request	Closed	P3	2026-03-06	Fixed	Integration	ProcessCustomerPartyMaster is not receiving an AcknowledgeCustomerPartyMaster	done
+MONARCH	MONARCH-51194	Custom Programming Request	Closed	P3	2026-03-06	Done	Foundation	SDS Veritiv (Orora): Upgrade 24.1.1.1 - 24.2.1.1	done
+MONARCH	MONARCH-51180	Bug	Closed	P2	2026-03-05	Fixed	Foundation	12.1 Special Characters Causing Jobs Not to Sync to AutoCount	done
+MONARCH	MONARCH-51179	Service Request	Closed	P2	2026-03-05	Done	Foundation	Service Request Autocount Employees Stuck / Transactions Not Flowing	done
+MONARCH	MONARCH-51176	Bug	Closed	P3	2026-03-05	Done	Foundation	Monarch Diagram Links Error ( Error occurred while accessing component property/method: Add Form / Add Task )	done
+MONARCH	MONARCH-51169	Bug	Closed	P2	2026-03-05	Fixed	Foundation	Data Correction ARItem and ARInvoiceJob Tables	done
+MONARCH	MONARCH-51168	Bug	Closed	P4	2026-03-04	Done	Foundation	AR Invoice Print Defect	done
+MONARCH	MONARCH-51167	Bug	Closed	P2	2026-03-04	Done	Foundation	Monarch API not honoring business rules	done
+MONARCH	MONARCH-51165	Custom Programming Request	PENDING CUSTOMER QA	P3	2026-03-04		Foundation	Baton Rouge: Create custom crystal Report Job Ticket's needed	indeterminate
+MONARCH	MONARCH-51164	Bug	Closed	P2	2026-03-04	Fixed	Foundation	Data Correction ARItem and ARInvoiceJob Tables	done
+MONARCH	MONARCH-51163	Bug	Closed	P2	2026-03-03	Done	Foundation	Data Correction Inventory reports are different than the item general data page total	done
+MONARCH	MONARCH-51162	Bug	Closed	P1	2026-03-03	Fixed	Foundation	Monarch sending Invalid XMLs to PrintFlow ( Error while parsing Job Due Date )	done
+MONARCH	MONARCH-51158	Bug	Closed	P2	2026-03-03	Done	Integration	Monarch-iQuoteIntegration-impositions are coming over incorrectly at Monarch	done
+MONARCH	MONARCH-51125	Bug	Closed	P2	2026-03-02	Fixed	Foundation	SDS Walsworth - BUG Multiple Problems with Month End Close this Month	done
+MONARCH	MONARCH-51124	Bug	Closed	P2	2026-03-02	Done	Foundation	Error when applying Filters on the PrintFlow Task Browse page under PO order line	done
+MONARCH	MONARCH-51122	Bug	Closed	P2	2026-03-02	Withdrawn	Foundation	Bug adding views Monarch Modernization	done
+MONARCH	MONARCH-51121	Bug	Closed	P2	2026-03-02	Fixed	Foundation	SDS Lewisburg - NACHA Integration Two Defects	done
+MONARCH	MONARCH-51113	Bug	Closed	P2	2026-03-02	Done	Foundation	MaterialDirector Outages - Multiple 2/25 - MSS Database Not Connected	done
+MONARCH	MONARCH-51089	Custom Programming Request	Closed	P2	2026-03-02	Done	Foundation	SDS FP Horak: 22.2.1.1 - 24.2.1.1 Upgrade	done
+MONARCH	MONARCH-51081	Bug	Closed	P2	2026-02-27	Fixed	Foundation	Data correction: NO JCT Record is available	done
+MONARCH	MONARCH-51079	Bug	Closed	P2	2026-02-26	Done	Foundation	PLI- LAS Vegas- Machine Card Data Correction	done
+MONARCH	MONARCH-51077	Bug	Closed	P3	2026-02-26	Done	Foundation	PrintFlow Task on PO Line disappears in Modernization	done
+MONARCH	MONARCH-51074	Bug	Closed	P2	2026-02-26	Fixed	Foundation: Accounting	Data correction Duplicating Invoice Issues	done
+MONARCH	MONARCH-51072	Bug	Closed	P2	2026-02-25	Fixed	Foundation	fix verification for suite-13.0 and 13.1 BUG MaterialDirector-Print Skid Error message Demo User	done
+MONARCH	MONARCH-51068	Custom Programming Request	Closed	P3	2026-02-23	Done	Foundation;MaterialDirector	SDS Imagine: Quote Material Director - Adhoc movement ignore same location movements	done
+MONARCH	MONARCH-51065	Bug	Closed	P2	2026-02-22	Done		Monarch Desktop Title Bar Remove or Change “EFI”	done
+MONARCH	MONARCH-51035	Bug	Closed	P2	2026-02-20	Fixed	Foundation	Data correction Order header not in Monarch 1250276	done
+MONARCH	MONARCH-51028	Bug	Closed	P2	2026-02-20	Fixed	Modernization	Full Job Close in Monarch Modernization should send the delete xml/notification to PF and iQuote	done
+MONARCH	MONARCH-51021	Bug	Closed	P2	2026-02-18	Fixed	Foundation	BUG MaterialDirector-Print Skid Error message Demo User	done
+MONARCH	MONARCH-51020	Bug	Closed	P2	2026-02-18	Fixed	Foundation: Integration	12.1 AP Invoice Stuck in Closed Batch - Record Not Posted / Closed	done
+MONARCH	MONARCH-50974	Bug	Closed	P2	2026-02-16	Done	Foundation: Job Management	BUG User intermittently receiving error message while deactivating jobs	done
+MONARCH	MONARCH-50973	Bug	Closed	P2	2026-02-16	Fixed	Foundation	BUG API not creating discounts for AP Invoices	done
+MONARCH	MONARCH-50971	Bug	Closed	P2	2026-02-16	Withdrawn	Foundation	Monarch Users General Data Cannot Change Password	done
+MONARCH	MONARCH-50948	Bug	Blocked	P2	2026-02-13		Foundation	BUG Monarch/ eCRM RFQ requests not completing in Monarch	indeterminate
+MONARCH	MONARCH-50947	Bug	Closed	P2	2026-02-13	Fixed	Planner: Order Entry	SDS Walsworth - Planner >Monarch Job Sync Issue in Litterbox	done
+MONARCH	MONARCH-50946	Custom Programming Request	Closed	P2	2026-02-13	Withdrawn	Foundation: Integration	SDS Repro - eInvoice Integration error	done
+MONARCH	MONARCH-50944	Bug	Closed	P2	2026-02-13	Fixed	Integration	Bug API AP Logic - InterCompany Hitting Wrong GL Accounts	done
+MONARCH	MONARCH-50941	Bug	Closed	P2	2026-02-12	Fixed	Foundation	upgraded to Suite 13.1 Monarch Progress 24.2.1.1, and they are getting an Error in asbroker1 on iQuote Job Sync	done
+MONARCH	MONARCH-50914	Bug	Closed	P2	2026-02-12	Fixed	Foundation	Data Correction InventoryItem Table II	done
+MONARCH	MONARCH-50910	Service Request	Closed	P2	2026-02-10	Fixed	Desktop/Frame: General	Print Preview on Windows 11 Devices	done
+MONARCH	MONARCH-50904	Bug	Closed	P2	2026-02-09	Done	Foundation	Data correction: Inventory Items Qty on Hand discrepancy	done
+MONARCH	MONARCH-50903	Bug	Closed	P2	2026-02-09	Fixed	Foundation: Integration	Supplier Query Command - Returns Wrong Payment Method for Pre-Paid	done
+MONARCH	MONARCH-50900	Bug	Closed	P2	2026-02-09	Done	Foundation	BUG Monarch Material Director Radius Client Version Message on Material Director PDT Guns	done
+MONARCH	MONARCH-50891	Bug	Closed	P2	2026-02-05	Fixed	Foundation	Data Correction AR Invoice #'s showing as AUTO	done
+MONARCH	MONARCH-50890	Bug	Closed	P2	2026-02-05	Fixed	Foundation	Resource Record not found when updating the status of a tag in the Schedule Board	done
+MONARCH	MONARCH-50889	Bug	Closed	P2	2026-02-05	Fixed	Foundation	Data Correction InventoryItem Table	done
+MONARCH	MONARCH-50883	Bug	Closed	P2	2026-02-04	Fixed	Foundation	Data correction Order header not in Monarch	done
+MONARCH	MONARCH-50882	Bug	Closed	P2	2026-02-04	Done	Foundation	BUG  Material Director New Printer Add Causes All Tags to Go there  Old case & Jira 01140093 Returned	done
+MONARCH	MONARCH-50860	Bug	Closed	P2	2026-02-03	Fixed	Foundation	OF Delete Two FG Order Invoices	done
+MONARCH	MONARCH-50853	Bug	Closed	P2	2026-01-30	Fixed	Foundation	SDS DS Graphics - GL Detail Report Output Excel Issue	done
+MONARCH	MONARCH-50852	Bug	Closed	P2	2026-01-30	Fixed	Foundation	Data Correction Trying to close a job again that was reopened but getting job distribution message	done
+MONARCH	MONARCH-50850	Bug	Closed	P2	2026-01-30	Fixed	Foundation	Data Correction arinvoiceheading Table	done
+MONARCH	MONARCH-50849	Bug	Closed	P2	2026-01-29	Done	Foundation	GL Detail Report Defect	done
+MONARCH	MONARCH-50848	Bug	Closed	P3	2026-01-29	Withdrawn	Foundation: Accounting	Mike Has an issue test 	done
+MONARCH	MONARCH-50843	Bug	Closed	P2	2026-01-29	Fixed	Foundation: Integration	MO Site Schedule Not Being Read into Monarch DB	done
+MONARCH	MONARCH-50842	Bug	Closed	P2	2026-01-28	Fixed	Foundation: Integration	12.1 AP API Command - Return Voucher Number Created	done
+MONARCH	MONARCH-50841	Bug	Closed	P2	2026-01-28	Done	Foundation	FG Items do not have any ON HAND Cost, however, OH cost appear in the inventory valuation report	done
+MONARCH	MONARCH-50840	Bug	Closed	P2	2026-01-28	Fixed	Foundation	Cash Receipts Duplicate Payment Showing in Available	done
+MONARCH	MONARCH-50839	Service Request	Closed	P2	2026-01-28	Fixed	Foundation	Inventory Customer to Company - ID stays the same	done
+MONARCH	MONARCH-50836	Service Request	Closed	P3	2026-01-27	Cancelled	Gateway	Monarch Broker - losing connection between iQuote, Monarch regularly	done
+MONARCH	MONARCH-50835	Bug	Closed	P2	2026-01-26	Fixed	Foundation	Data Correction Issue with reversing material material transaction does not show up in closed transactions	done
+MONARCH	MONARCH-50833	Custom Programming Request	Closed	P3	2026-01-22	Done	Foundation: Accounting	SDS Blanks: ARInvoiceAutoEmail - Automatic Mail Definition change PDF name	done
+MONARCH	MONARCH-50831	Bug	Closed	P2	2026-01-21	Fixed	Foundation	Updating or Modifying PF links create circular links which crashes PF4D	done
+MONARCH	MONARCH-50807	Bug	Closed	P2	2026-01-19	Fixed	Foundation	Data Correction Order header missing in Monarch but shipped in Printstream	done
+MONARCH	MONARCH-50806	Custom Programming Request	Closed	P2	2026-01-19	Done	eCRM	SDS  PLI - INTL in ECRM Locale Dropdown	done
+MONARCH	MONARCH-50801	Bug	Closed	P2	2026-01-16	Performing to Specifications	Foundation	Bug Automatic Mail Events SMTPAPI bounce backs when sending to two email addresses	done
+MONARCH	MONARCH-50800	Custom Programming Request	Closed	P3	2026-01-14	Cancelled	Gateway	SDS PLI - Monarch Gateway Add Credit Hold to CustomerQuery and CustomerCommand API.	done
+MONARCH	MONARCH-50799	Bug	Closed	P2	2026-01-14	Done	Integration	SDS Walsworth - Bug Monarch: Third Party Integrations	done
+MONARCH	MONARCH-50798	Bug	Closed	P3	2026-01-14	Cancelled	Foundation	Cannot add email address to existing CSR record.	done
+MONARCH	MONARCH-50797	Custom Programming Request	Closed	P3	2026-01-14	Done	Gateway	SDS PLI - Request Credit Hold Mass update	done
+MONARCH	MONARCH-50786	Service Request	Closed	P2	2026-01-14	No Fix	Foundation	Service Request  FG Job close getting hungup Job 51979-1 Can you put logging on this	done
+MONARCH	MONARCH-50784	Bug	Closed	P2	2026-01-13	Done	iQuote	iQuote Planned Material Data Qty incorrect	done
+MONARCH	MONARCH-50777	Bug	Closed	P2	2026-01-09	Fixed	Foundation	Data Correction Delete Duplicated pull Tickets from order header same as case#01157941	done
+MONARCH	MONARCH-50776	Custom Programming Request	Awaiting Approval	P3	2026-01-09		Foundation	SDS VisoGraphics - AP ACH Payments - Positive Pay Quote	new
+MONARCH	MONARCH-50773	Service Request	Closed	P2	2026-01-08	Fixed	Foundation: System/General	SDS RRD - Roundtable Partner Site Request - Suite 13.1	done
+MONARCH	MONARCH-50772	Bug	Closed	P2	2026-01-08	Withdrawn	Foundation: Purchasing	Purchase Order Requisitions sort settings no longer saved	done
+MONARCH	MONARCH-50766	Bug	Closed	P2	2026-01-07	Fixed	Foundation	Data Correction need to delete canceled pull tickets	done
+MONARCH	MONARCH-50741	Bug	Closed	P2	2026-01-07	Done	iQuote Foundation Integration	When Monarch receives a Production Order Header message for a project that is already linked to an existing MIS Job, it generates a new MIS Job ID instead of returning or reusing the existing one.	done
+MONARCH	MONARCH-50708	Bug	Closed	P2	2026-01-06	Done	Integration	Estimated Paper in iQuote not in Monarch Cost Sheet	done
+MONARCH	MONARCH-50706	Bug	Closed	P2	2026-01-05	Fixed	Foundation	GL Detail Report Output to Excel Issues Column Data Incorrect	done
+MONARCH	MONARCH-50703	Custom Programming Request	Closed	P2	2026-01-02	Done	Foundation: Accounting	SCS Imagine - Add Job ID as Search Criteria on AR Inquiry Screen	done
+MONARCH	MONARCH-50702	Custom Programming Request	Closed	P3	2026-01-02	Fixed	Foundation: Job Management	SCS Everett: Payroll Transfer .CSV File Format - Change	done
+MONARCH	MONARCH-50701	Bug	Closed	P2	2025-12-31	Fixed	Foundation: Accounting	Data Correction duplicate Invoice attached to 2 jobs	done

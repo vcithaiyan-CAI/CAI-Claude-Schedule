@@ -9,6 +9,7 @@ Scripts and prompts for the scheduled Claude tasks that keep our Confluence stat
 | `bedrock-test-automation-daily` | weekdays 11:00 | Rebuilds the "Monarch & iQuote \| Bedrock Test Automation — Live Status" page (tables, burndown charts, per-person tables, new test cases, daily history) from Jira | `tools/bedrock_page.py` |
 | `bedrock-dec-defects-weekday` | weekdays 11:00 | Rebuilds the "Bedrock Defects Closed – December 2026" page from Jira | `tools/bedrock_dec_defects.py` |
 | `monarch-helper-refresh-weekly` | Fridays 17:00 | Runs the helper refresh in the `monarch.desktop.automation` repo, pushes a `helpers/refresh-<date>` branch and opens a PR if anything changed | `tools\refresh_helpers.ps1` in that other repo (not stored here) |
+| `qa-fullwidth-enforce-daily` | daily (time to be set) | Checks the three QA Customer Issue Analysis pages (MONARCH Nov 2026, MONARCH YTD 2026, IQUOTE YTD 2026) are full-width and resets any that changed | `tools/set_fullwidth_qa_pages.ps1` |
 
 The prompt for each task is in `schedules/<task id>/SKILL.md`. The Claude desktop app reads the live copy from
 `C:\Users\<you>\.claude\scheduled-tasks\<task id>\SKILL.md`, so after editing a prompt here, update the task in the app
@@ -17,7 +18,7 @@ as well (and the other way round).
 ## Layout
 
 ```
-tools/      bedrock_page.py, bedrock_charts.py, bedrock_dec_defects.py
+tools/      bedrock_page.py, bedrock_charts.py, bedrock_dec_defects.py, set_fullwidth_qa_pages.ps1
 charts/     history.json (the daily burn log, kept); generated charts and page.html are git-ignored
 docs/       Live_Tracking_Board_Kit/  guide + sanitised scripts for other teams to reuse
 schedules/  one folder per scheduled task with its prompt (SKILL.md)
@@ -36,6 +37,8 @@ $env:PYTHONIOENCODING = "utf-8"
 & "<path to python.exe>" tools\bedrock_page.py --out charts
 # December defects page
 python -X utf8 tools\bedrock_dec_defects.py
+# QA analysis pages: full-width check (exit code 1 if any value is still wrong)
+powershell -NoProfile -ExecutionPolicy Bypass -File tools\set_fullwidth_qa_pages.ps1
 ```
 
 ## Notes
