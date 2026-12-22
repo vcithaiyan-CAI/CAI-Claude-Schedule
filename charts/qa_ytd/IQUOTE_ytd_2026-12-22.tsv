@@ -1,0 +1,360 @@
+IQUOTE	IQUOTE-31460	Service Request	Open	P4	2026-12-18		API	[SF-00436026]  1422556 iQuote Price Detail Problem - Breaking Components	new
+IQUOTE	IQUOTE-31291	Service Request	Open	P4	2026-12-14		API	[SF-00436026]  1422556 iQuote Price Detail Problem - Breaking Components	new
+IQUOTE	IQUOTE-31153	Service Request	Open	P2	2026-12-08		API	[SF-00423869]  iQuote not sending product to Monarch / AutoCOunt	new
+IQUOTE	IQUOTE-31121	Bug	Open	P2	2026-12-08		JDF	TXjdfCtrl.GetJobToSubmit Error in 14.1	new
+IQUOTE	IQUOTE-31110	Service Request	Open	P4	2026-12-07		API	[SF-00427252]  iQuote 14.0 - Object - Apply Workflow - 30+ Minutes Not Completing	new
+IQUOTE	IQUOTE-31035	Bug	TRIAGE REQUIRED	P2	2026-12-04		Integrations - Foundation	Sub Jobs double pricing - When using sub job manager with final products that have an association, iQuote is sending the pricing for the final components on the association as well as for the final pricing	new
+IQUOTE	IQUOTE-31027	Service Request	Closed	P2	2026-12-03	Duplicate	API	[SF-00427252]  iQuote 14.0 - Object - Apply Workflow - 30+ Minutes Not Completing	done
+IQUOTE	IQUOTE-31409	Bug	CODE REVIEW	P2	2026-12-02			 iQuote forced MIS job ID , missing ID value within XML as result   next sequential Monarch job ID created	indeterminate
+IQUOTE	IQUOTE-31015	Service Request	Open	P2	2026-11-27			Folding scheme variant for FX_32 2 web rejected when web order and page cells are mirrored to match the planner imposition	new
+IQUOTE	IQUOTE-29677	Service Request	Ready for Development	P3	2026-11-25		API	Estimate 391836 - Multi Web production group 6 WEB TMMW FF - 0FL will not engineer with is less than 6.5" for all plies	indeterminate
+IQUOTE	IQUOTE-29676	Service Request	Ready for Development	P3	2026-11-25		API	Estimate>Negotiation> Transformation cost>Total Production Time Incorrect	indeterminate
+IQUOTE	IQUOTE-29647	Service Request	Closed	P4	2026-11-22	Duplicate	API	[SF-a0Ug100000PU8Ht]  1403677 1080 - Inline Sheeting Functionality	done
+IQUOTE	IQUOTE-29646	Bug	Open	P2	2026-11-20		Core - Engineering Calc	iQuote is calculating an expensive route (Raw Material calculated by Thousand)	new
+IQUOTE	IQUOTE-29641	Service Request	Ready for Development	P4	2026-11-19		API	Specification Code wiped out iQuote estimate - sending copied estimate xml from EPIC  : There is no component with code 101 in the estimate 149062	indeterminate
+IQUOTE	IQUOTE-29635	Service Request	Ready for Development	P2	2026-11-19		API	incorrect material calculation when using the inline sheeter characteristic (1080 - Inline sheeter)	indeterminate
+IQUOTE	IQUOTE-29633	Service Request	Open	P4	2026-11-18		API	[SF-a0Ug100000OvvoX]  Ability to set different Remuneration group for a group of reps	new
+IQUOTE	IQUOTE-29630	Service Request	Closed	P4	2026-11-18	Duplicate	API	[SF-a0Ug100000PJJLV]  In-line Sheeter calculates MR footage incorrectly for collator	done
+IQUOTE	IQUOTE-29629	Service Request	Closed	P4	2026-11-18	Duplicate	API	[SF-a0Ug100000OvvoX]  Ability to set different Remuneration group for a group of reps	done
+IQUOTE	IQUOTE-29628	Service Request	Closed	P4	2026-11-18	Duplicate	API	[SF-a0Ug100000OvvoX]  Ability to set different Remuneration group for a group of reps	done
+IQUOTE	IQUOTE-29612	Service Request	Ready for Development	P2	2026-11-18		API	In-line Sheeter calculates MR footage incorrectly for collator	indeterminate
+IQUOTE	IQUOTE-29572	Service Request	Closed	P4	2026-11-16	Duplicate	API	[SF-a0Ug100000OvvoX]  Ability to set different Remuneration group for a group of reps	done
+IQUOTE	IQUOTE-29569	Bug	Closed	High	2026-11-14	Done	API	[SF-a0Ug100000ODlT7]  1444821 iQuote job ticket error after upgrading SQL server and Suite 14.0	done
+IQUOTE	IQUOTE-29560	Bug	Closed	High	2026-11-12	Done	API	Initial BOD XML is blank	done
+IQUOTE	IQUOTE-29543	Service Request	Open	High	2026-11-11		Core - Estimate;Core - Job;Core - Request for Quote;Smart Notes	[SF-a0Ug100000OTkpd]  Inconsistent Component and Product Ordering Sequence Across RFQ, Estimate, Job, and Smart Notes	new
+IQUOTE	IQUOTE-29509	Service Request	Open	P4	2026-11-10		API	[SF-a0Ug100000OIJRR]  1451458 iQuote - Characteristic Print Type > Printing Process does not work for Digital Printer	new
+IQUOTE	IQUOTE-29489	Service Request	Ready for Development	High	2026-11-10		API	[SF-a0Ug100000ODlT7]  1444821 iQuote job ticket error after upgrading SQL server and Suite 14.0	indeterminate
+IQUOTE	IQUOTE-29488	Bug	Closed	Medium (migrated)	2026-11-10	Fixed	API	[SF-a0Ug100000ODXTN]  After upgrading to iQuote v14.1.1.011 And v14.1.2.007 iQuote is generating a "Object reference not set to an instance of an object" error	done
+IQUOTE	IQUOTE-29095	Service Request	Open	P2	2026-11-04		API	[SF-a0Ug100000NRsru]  Some iQuote jobs are displaying an error when making a change	new
+IQUOTE	IQUOTE-29088	Service Request	Closed	High	2026-11-03	Won't Fix	API	[SF-a0Ug100000NNNt8]  1453956 Customer cant apply WorkFlow in iQuote	done
+IQUOTE	IQUOTE-29087	Service Request	Ready for Review	High	2026-11-03		API	[SF-a0Ug100000NIlw7]  Mail Pack weights and dimensions -Adding additional sheets using the factoring calculation in composition detail does have any impact upon the pack weight or thickness.	indeterminate
+IQUOTE	IQUOTE-29086	Service Request	Open	P3	2026-11-03		API	[SF-a0Ug100000NFKZZ]  Understanding Envelope Format	new
+IQUOTE	IQUOTE-29085	Service Request	Open	P4	2026-11-03		API	[SF-a0Ug100000MvJ7h]  1426296 Strip Integrated Liner Streams	new
+IQUOTE	IQUOTE-28966	Design Flaw	Acceptance Testing	P4	2026-10-22		Core - Engineering Calc	Strip integrated Product is not calculated the properly amount of paper for the label liner	indeterminate
+IQUOTE	IQUOTE-28963	Service Request	Open	P3	2026-10-22		API	[SF-a0Ug100000LeO7a]  1450062 Engineering assigns EPS Versioning Adapter to LA while production is in TC	new
+IQUOTE	IQUOTE-28888	Bug	Closed	P2	2026-10-13	Done	Core - Estimate	Quotes failing to auto-calculate when being sent via pricing service	done
+IQUOTE	IQUOTE-28846	Bug	Closed	P2	2026-10-07	No Change	Core - Estimate	Estimate / Engineering Tab schematic displays incorrect material sequence based on Product Specification	done
+IQUOTE	IQUOTE-28844	Bug	Ready for QA	P2	2026-10-07		Core - Records / General Functions	iQuote Ram Usage High - BOD Import Slow	indeterminate
+IQUOTE	IQUOTE-28642	Bug	CODE REVIEW	P3	2026-10-07		Integrations - Foundation	iQuote XML Export Omits Second Produced Component for Guillotine Cut Operation — Causing AutoCount Data Collection Failure	indeterminate
+IQUOTE	IQUOTE-28641	Bug	VERIFIED	P3	2026-10-07		Core - Production Order	iQuote XML exports an orphaned component and incorrect product allocation for 9-up Conventional Cut — causes incorrect Monarch/AutoCount quantities and blank pallet-label product	new
+IQUOTE	IQUOTE-28403	Bug	Open	P3	2026-09-26		General Functions and Registers	Santa Marta - The job does not calculate engineering when the Die Cut tool is selected. This occurs only when the component is versioned.	new
+IQUOTE	IQUOTE-28391	Service Request	Blocked	P2	2026-09-25		Core - Reports	Forms issues on job ticket	indeterminate
+IQUOTE	IQUOTE-28372	Bug	Closed	P4	2026-09-22	Done	Core - Price Service	Creating Estimate via Price Service throws "An item with the same key has already been added" when RFQ has multiple lines sharing the same underlying component	done
+IQUOTE	IQUOTE-28349	Bug	Closed	P2	2026-09-18	Not a bug	Core - Estimate	Sheet Size on Engineering vs Neg. Page vs. JDF & PrintFlow	done
+IQUOTE	IQUOTE-28336	Bug	Closed	P3	2026-09-18	Done	Core - Engineering Calc	An item with the same key has already been added. Key: 3176	done
+IQUOTE	IQUOTE-28296	Bug	Closed	P3	2026-09-15	Done	Core - Estimate	13.1 Negotiation Chevron Totals Material & Labor Hours	done
+IQUOTE	IQUOTE-28295	Bug	Closed	P2	2026-09-15	Not a bug	Core - Estimate	Spreadsheet Template - additional material components are ignored.	done
+IQUOTE	IQUOTE-28290	Bug	VERIFIED	P3	2026-09-11		Integrations - ArtiosCAD	Estimate does not calculate when all Layout Styles simulation are checked	new
+IQUOTE	IQUOTE-28289	Service Request	Open	P2	2026-09-10		Core - Estimate	Incorrect substrate cost calculation by range when using a Generic substrate format	new
+IQUOTE	IQUOTE-28286	Service Request	Closed	P2	2026-09-10	Done	Core - Estimate	Screen Making Doubling (Plates) 12x4 layout	done
+IQUOTE	IQUOTE-28264	Service Request	Open	P2	2026-09-10		Core - Estimate	WestRock iQuote import colors incorrectly within Estimate	new
+IQUOTE	IQUOTE-28263	Bug	Closed	P3	2026-09-09	Done	Integrations - ArtiosCAD	Alzamora - Estimate does not generate engineering when using the Automation Esko format	done
+IQUOTE	IQUOTE-28262	Bug	Closed	P2	2026-09-09	Done	Core - Estimate	The system displays variations in Pallet Cost when the display mode is changed	done
+IQUOTE	IQUOTE-28261	Service Request	Ready for Review	P2	2026-09-09		Integrations - ArtiosCAD	Association displays an error when trying to associate Die cut when using Esko Automation Format	indeterminate
+IQUOTE	IQUOTE-28253	Bug	Closed	P2	2026-09-07	Done	General Functions and Registers	13.1 DB Lock - qttTMCalculationUserPreference Delete	done
+IQUOTE	IQUOTE-28247	Bug	Closed	P2	2026-09-04	Done	Core - Engineering Calc	Imagine iQuote > extreme SQL CPU utilization 	done
+IQUOTE	IQUOTE-28236	Service Request	Blocked	P2	2026-09-02		General Functions and Registers	13.1 DB Lock - crmTCCustomerService Table	indeterminate
+IQUOTE	IQUOTE-28235	Bug	Closed	P2	2026-09-02	Done	General Functions and Registers	13.1 DB Block - wfwTMObj Table	done
+IQUOTE	IQUOTE-28200	Service Request	Closed	P2	2026-08-28	Done	JDF	BuildFix	done
+IQUOTE	IQUOTE-28197	Service Request	Closed	P2	2026-08-27	Done	Core - Engineering Calc	Production Conflicts > 1002 - The substrate selected in the component does not have any raw material available	done
+IQUOTE	IQUOTE-28195	Bug	Closed	P3	2026-08-27	Done	Core - Estimate	An item with the same key has already been added. Key:	done
+IQUOTE	IQUOTE-28191	Bug	Closed	P2	2026-08-27	Done	Core - Engineering Calc	Imagine > iQuote v13.1.6.022 calculating wrong cost	done
+IQUOTE	IQUOTE-28176	Bug	Closed	P1	2026-08-25	Won't Fix	Core - Estimate	Error: Error: An item with the same key has already been added. Key 12539895	done
+IQUOTE	IQUOTE-28171	Bug	Closed	P2	2026-08-25	Done	Core - Estimate	Incorrect Weight Multiply Forms	done
+IQUOTE	IQUOTE-28152	Bug	Closed	P3	2026-08-21	Done	Core - Estimate	iQuote job number character limitation issue.	done
+IQUOTE	IQUOTE-28136	Bug	Closed	P1	2026-08-21	Done	Core - Estimate	Error Message - Going from In Proposal to Making Estimate	done
+IQUOTE	IQUOTE-28134	Bug	Acceptance Testing	P3	2026-08-21		Integrations - Foundation	iQuote added job suffix that resulted in creating 2 different Monarch job numbers	indeterminate
+IQUOTE	IQUOTE-28132	Bug	Open	P4	2026-08-21		Core - Engineering Calc	Guillotine Cutter 1003 vs 1085	new
+IQUOTE	IQUOTE-28099	Service Request	Closed	P2	2026-08-17	Done	Core - Records / General Functions	Turn Off CSR Checkbox in iQuote for all inactive users	done
+IQUOTE	IQUOTE-28094	Service Request	Closed	P2	2026-08-16	No Fix	General Functions and Registers	Unable to edit raw material for NA - SBS	done
+IQUOTE	IQUOTE-28089	Bug	Closed	P2	2026-08-16	Done	General Functions and Registers	Westrock - Unable to open specific Substrate or Substrate Type record	done
+IQUOTE	IQUOTE-28069	Bug	Closed	P2	2026-08-13	Done	Core - Engineering Calc	iQuote is showing an Engineerig error when we are using Dye sublimation with Fabric (Folded) Flexible Format	done
+IQUOTE	IQUOTE-28067	Bug	Closed	P4	2026-08-13	Done	Core - Engineering Calc	 Unhandled FI type. OldFI type: EngGraphFIFoldingSchemeSimple NewFI type: EngGraphFIFoldingSchemeSimple	done
+IQUOTE	IQUOTE-28019	Bug	Closed	P3	2026-08-12	Done	General Functions and Registers	SchedulesCallbackError	done
+IQUOTE	IQUOTE-27990	Service Request	Closed	P3	2026-08-11	Done	Core - Engineering Calc	Use Case (Gathering on Press)	done
+IQUOTE	IQUOTE-27988	Bug	In Progress	P3	2026-08-11		Core - Engineering Calc	Envelope Flat Size Calculation Swaps Width/Height	indeterminate
+IQUOTE	IQUOTE-27982	Service Request	Closed	P2	2026-08-11	Fixed	Core - Engineering Calc	Not able engineer estimate after patch install -  Unhandled FI type. OldFI type: EngGraphFIFoldingSchemeSimple NewFI type: EngGraphFIFoldingSchemeSimple	done
+IQUOTE	IQUOTE-27981	Service Request	Closed	P2	2026-08-10	Done	Core - Records / General Functions	[Southeastern Printing] iQuote v11.1 → v14.0.1.072 Upgrade Blockers	done
+IQUOTE	IQUOTE-27939	Bug	Closed	P2	2026-08-06	Done	Core - Engineering Calc	iQuote is not setting up "Calculate Service Price for the entire Estimate" correctly a new estimate from Price Services.	done
+IQUOTE	IQUOTE-27935	Bug	Closed	P2	2026-08-06	No Change	Core - Product Specification	iQuote error when attempting to see a Product	done
+IQUOTE	IQUOTE-27927	Service Request	Closed	P3	2026-08-06	Done	Core - Estimate	Estimate 1313 – Job 00629 Sales Order 621 shipment not created	done
+IQUOTE	IQUOTE-27915	Service Request	Closed	P3	2026-08-05	Done	Core - Estimate	Digital Press - Goods Qty is 2x the Total Produced Qty	done
+IQUOTE	IQUOTE-27913	Bug	Closed	P2	2026-08-05	Done	Core - Engineering Calc	Inkjet Functionality with Loose Saddle and Kit 	done
+IQUOTE	IQUOTE-27911	Bug	Closed	P2	2026-08-05	Done	Integrations - Foundation	Incorrect Number Out calculated for cutting operation when Generic characteristic is applied across two versioned component associations	done
+IQUOTE	IQUOTE-27909	Bug	Closed	P2	2026-08-05	Won't Fix	Core - Estimate	Incorrect Runs calculation when the versioned component has an association component	done
+IQUOTE	IQUOTE-27908	Bug	Closed	P2	2026-08-05	Done	Core - Estimate	Alzamora -  Functionality 1025 is not validating the carton's closed format when a version is present.	done
+IQUOTE	IQUOTE-27905	Bug	Closed	P2	2026-08-04	Done	Core - Engineering Calc	iQuote is collapsing in just one line Varnishes that has different definition in "Total coverage Calculated with Plate	done
+IQUOTE	IQUOTE-27894	Service Request	Blocked	P4	2026-08-04		IPlan (OP)	Smart Notes deleted content reappears	indeterminate
+IQUOTE	IQUOTE-27893	Bug	Closed	P3	2026-08-04	Done	General Functions and Registers	Prospect Customer MIS CustomerID	done
+IQUOTE	IQUOTE-27881	Bug	Closed	P2	2026-07-31	No Fix	Core - Estimate	Sheetfed Not Utilizing for sheet	done
+IQUOTE	IQUOTE-27880	Bug	Closed	P2	2026-07-31	Done	Core - Estimate	Integrated Label - Incorrect Footage (blank label)	done
+IQUOTE	IQUOTE-27879	Service Request	Blocked	P4	2026-07-31		Integrations - eCRM	MIS CSR ID	indeterminate
+IQUOTE	IQUOTE-27873	Bug	Closed	P2	2026-07-30	No Fix	Core - Engineering Calc	Engineering and Job Quantities Reset After Shipping Import Date Mismatch	done
+IQUOTE	IQUOTE-27864	Bug	Closed	P2	2026-07-29	Done	Core - Engineering Calc	Containerization with Import	done
+IQUOTE	IQUOTE-27850	Bug	Open	P2	2026-07-28		General Functions and Registers	Alzamora - iQuote Standalone incorrectly validating FSC characteristic on inventory items	new
+IQUOTE	IQUOTE-27849	Bug	CODE REVIEW	P3	2026-07-28		Core - Estimate	Index was outside the bounds of the array error message	indeterminate
+IQUOTE	IQUOTE-27848	Bug	Blocked	P3	2026-07-28		Core - Engineering Calc	Sales order not getting added to Unique ID in SHipping	indeterminate
+IQUOTE	IQUOTE-27847	Bug	CODE REVIEW	P3	2026-07-28		Core - Engineering Calc	Shipping Update cause Engineering to have to be recalculated	indeterminate
+IQUOTE	IQUOTE-27846	Bug	Closed	P3	2026-07-28	No Fix	Core - Engineering Calc	Bogus Ship Line	done
+IQUOTE	IQUOTE-27825	Bug	Open	P3	2026-07-25		General Functions and Registers	Kromos - Sales Type Not reflected correctly	new
+IQUOTE	IQUOTE-27824	Bug	Closed	P3	2026-07-25	No Fix	General Functions and Registers	Specific envelopes fail when in a multiple tiered product structure”	done
+IQUOTE	IQUOTE-27823	Bug	Blocked	P3	2026-07-25		General Functions and Registers	Provided Envelope requiring a cost when not included in and inserted product”.	indeterminate
+IQUOTE	IQUOTE-27822	Service Request	Closed	P3	2026-07-25	No Change	Core - Production Order	Material Quantity Rounded Up - Causes Monarch Cost Issue	done
+IQUOTE	IQUOTE-27821	Service Request	Open	P2	2026-07-24		General Functions and Registers	Ink Difficulties	new
+IQUOTE	IQUOTE-27820	Bug	Closed	P2	2026-07-24	Done	General Functions and Registers	Meyers Printing - iQuote Jobs being sent to Radius Creating incorrect task qty for Carton Jobs with Hand Stripping	done
+IQUOTE	IQUOTE-27819	Bug	Closed	P2	2026-07-24	Done	iQuote	Signature Detail when working with two webs issues	done
+IQUOTE	IQUOTE-27818	Bug	Closed	P2	2026-07-24	Done	JDF	"Object reference not set to an instance of an object." message when attempting to send the JDF from iQuote	done
+IQUOTE	IQUOTE-27762	Bug	Closed	P2	2026-07-22	Done	Core - Engineering Calc	ALZAMORA > Format Automation does not calculate with coupling component	done
+IQUOTE	IQUOTE-27760	Service Request	Blocked	P3	2026-07-22		General Functions and Registers	Alzamora - Intermittent Sales Price Rendering Issue in Reports	indeterminate
+IQUOTE	IQUOTE-27754	Bug	Closed	P2	2026-07-21	Done	Core - Records / General Functions	Sales Order - Item with same key has already been added	done
+IQUOTE	IQUOTE-27737	Bug	Ready for QA	P2	2026-07-17		Core - Records / General Functions	Deadlock between cost-item insert and media-format cleanup delete (cstTCCostSubAccount / engTCMediaFormat)	indeterminate
+IQUOTE	IQUOTE-27729	Service Request	Closed	P3	2026-07-17	Done	Core - Engineering Calc	Characteristic set to allow version level selection	done
+IQUOTE	IQUOTE-27728	Service Request	Closed	P3	2026-07-17	Completed	Core - Engineering Calc	Heatset and Coldset Press with capable combo runs of both ink types	done
+IQUOTE	IQUOTE-27727	Service Request	Open	P3	2026-07-17		Core - Engineering Calc	6 Webs and greater - wont calculate	new
+IQUOTE	IQUOTE-27725	Service Request	Closed	P3	2026-07-17	Done	Core - Engineering Calc	Double Parallel work\Estimate times out never calculates for greater than 32 pages.	done
+IQUOTE	IQUOTE-27722	Bug	Ready for QA	P2	2026-07-16		Core - Estimate	Color Def. Not Calculating Correct # of Plates	indeterminate
+IQUOTE	IQUOTE-27705	Bug	Closed	P2	2026-07-14	Not a bug	Core - Estimate	Color Definition & User Defined Print Runs	done
+IQUOTE	IQUOTE-27704	Service Request	Closed	P3	2026-07-14	Done	Core - Estimate	Letter Component Laydown and Imaging are incorrect in 14.0 compared to 13.0	done
+IQUOTE	IQUOTE-27698	Service Request	Closed	P2	2026-07-13	Done	Core - Engineering Calc	iQuote Exhausts Available Memory Due to IQuote.OPE.engSEngine.exe resource exhaustion	done
+IQUOTE	IQUOTE-27696	Bug	Closed	P3	2026-07-13	Not a bug	Core - Tooling	Activity Detail on Tools Tab	done
+IQUOTE	IQUOTE-27695	Bug	Ready for QA	P3	2026-07-13		Core - Product Specification	Users being kicked out of system	indeterminate
+IQUOTE	IQUOTE-27690	Service Request	Closed	P2	2026-07-10	Done	General Functions and Registers	13.1 DB Lock - iQuote - wfwTMObjAccessed Table	done
+IQUOTE	IQUOTE-27686	Bug	Closed	P2	2026-07-09	Done	General Functions and Registers	iQuote: Failing to hold engineering for exceptions	done
+IQUOTE	IQUOTE-27685	Bug	Closed	P2	2026-07-09	Done	General Functions and Registers	13.1 DataBase Lock - iQuote - engTCScope Table	done
+IQUOTE	IQUOTE-27684	Bug	Closed	P2	2026-07-09	Done	Core - Estimate	Association Characteristic Failure - All Components Must Have Same Generic Tool	done
+IQUOTE	IQUOTE-27683	Bug	Closed	P3	2026-07-09	Done	Core - Records / General Functions	iQuote Job  History Chevron - displaying date format as DD/MM/YY instead of expected MM/DD/YY	done
+IQUOTE	IQUOTE-27661	Bug	Open	P2	2026-07-07		General Functions and Registers	Issue observed after fix in IQUOTE-24273: Cost table copy has created a price by range that was not on the copy from	new
+IQUOTE	IQUOTE-27657	Bug	Closed	P1	2026-07-07	Done	Core - Records / General Functions	Imagine - iQuote Not Accessible > Service will not stay running.	done
+IQUOTE	IQUOTE-27656	Service Request	Closed	P2	2026-07-06	Done	Core - Estimate	Roll label margin override	done
+IQUOTE	IQUOTE-27654	Service Request	Closed	P2	2026-07-06	Done	Core - Estimate	1080 - Inline Sheeting Functionality	done
+IQUOTE	IQUOTE-27653	Bug	Closed	P3	2026-07-06	Done	Core - Estimate	13.1 PS is Changing Error	done
+IQUOTE	IQUOTE-27633	Bug	Closed	P3	2026-07-02	Done	General Functions and Registers	Quote Cancellation by Accident	done
+IQUOTE	IQUOTE-27632	Bug	Closed	P3	2026-07-02	Done	General Functions and Registers	Auto note on taping characteristic	done
+IQUOTE	IQUOTE-27599	Bug	Closed	P3	2026-06-26	Done	Core - Engineering Calc	Voided Shipments	done
+IQUOTE	IQUOTE-27592	Service Request	Ready for Review	P3	2026-06-26		Core - Estimate	Incorrect Cutting Format in negotiation when no sheet rotator and no print	indeterminate
+IQUOTE	IQUOTE-27582	Bug	Closed	P3	2026-06-24	Done	Core - Records / General Functions	ProcessItemMaster message is not sent to eflow when item is created in estimate screen.	done
+IQUOTE	IQUOTE-27581	Bug	Closed	P2	2026-06-24	Done	IPlan (OP)	Object Reference When Open a Job	done
+IQUOTE	IQUOTE-27580	Bug	Open	P2	2026-06-23		Core - Engineering Calc	Regular Association > Do not allow selecting Mailing Format with Cut Area different from zero.	new
+IQUOTE	IQUOTE-27579	Bug	Closed	P2	2026-06-23	Done	Core - Records / General Functions	13.1 iQuote Characteristic Custom Descriptions - output  removing custom text	done
+IQUOTE	IQUOTE-27573	Bug	Closed	P3	2026-06-23	Done	Core - Estimate	Boxes Not Calculating Correctly , versioning leaf format	done
+IQUOTE	IQUOTE-27569	Bug	In Progress	P2	2026-06-23		Core - Production Order	DB Locking - engtmrcch	indeterminate
+IQUOTE	IQUOTE-27563	Bug	Closed	P3	2026-06-23	Done	Core - Estimate	GrammageDisplayValue not found or does not belong to the Substrate Type..	done
+IQUOTE	IQUOTE-27560	Service Request	Ready for Review	P2	2026-06-22		Core - Estimate	associating perfect bind covers not functional - Error: It was not possible to define a layout automatically. Please, define it manually	indeterminate
+IQUOTE	IQUOTE-27559	Service Request	Closed	P2	2026-06-22	Fixed	Framework	iQuote error opening jobs    Object reference not set to an instance of an object.	done
+IQUOTE	IQUOTE-27558	Bug	Blocked	P3	2026-06-22		Core - Estimate	Blank Label with Multiple Materials - Not Displaying Layout Accurately	indeterminate
+IQUOTE	IQUOTE-27547	Design Flaw	Closed	P2	2026-06-18	Done	Core - Engineering Calc	Folding Scheme validation: do not show incompatible items as selectable variants	done
+IQUOTE	IQUOTE-27545	Bug	Closed	P2	2026-06-18	Done	Core - Estimate	Spreadsheet Import - Colors- Once you create an Estimate from the RFQ, the colors for the Pantone-1 and Pantone-2 are the wrong colors.	done
+IQUOTE	IQUOTE-27539	Bug	Closed	P2	2026-06-17	Done	Core - Engineering Calc	Folding Scheme – Do Not Validate Inactive Folding Schemes	done
+IQUOTE	IQUOTE-27534	Bug	Closed	P2	2026-06-17	Done	Core - Estimate	Boxes and Pallets not calculating correctly for Versioned Combined Products 13.1.5.018 even after path installed ref iQuote- 25107	done
+IQUOTE	IQUOTE-27533	Service Request	Open	P2	2026-06-17		Core - Production Order	12.1 iQuote BOD  basTCImportData processing Delays	new
+IQUOTE	IQUOTE-27530	Bug	Blocked	P2	2026-06-16		Core - Estimate	IPSIS > Error when trying to import a spreadsheet - RFQ	indeterminate
+IQUOTE	IQUOTE-27529	Design Flaw	Open	P3	2026-06-16		Core - Engineering Calc	Inventory items assigned as Substrate and Envelopes	new
+IQUOTE	IQUOTE-27527	Service Request	Blocked	P3	2026-06-15		Core - Reports	EST 22251	indeterminate
+IQUOTE	IQUOTE-27526	Bug	Closed	P3	2026-06-15	Done	Core - Reports	iQuote Est 22676	done
+IQUOTE	IQUOTE-27525	Bug	Acceptance Testing	P3	2026-06-15		Core - Estimate	Generic Tools filter in Estimate “Select Tool Spec”	indeterminate
+IQUOTE	IQUOTE-27524	Bug	Ready for QA	P3	2026-06-12		Core - Engineering Calc	iQuote: Production Group "Fixed" setup value are not divided over multiple components when one of the components uses "Product Versioning"	indeterminate
+IQUOTE	IQUOTE-27520	Service Request	Closed	P2	2026-06-12	Done	Core - Estimate	iQuote Negotiation - Other costs 'user deifned' quantity not populating for all options	done
+IQUOTE	IQUOTE-27517	Bug	Closed	P3	2026-06-11	Done	Core - Engineering Calc	Cannot Emboss Small Plastic Card Size	done
+IQUOTE	IQUOTE-27516	Service Request	Closed	P2	2026-06-11	Done	Core - Estimate	13.1 - Pricing Not Setting Correctly - rounding issue	done
+IQUOTE	IQUOTE-27515	Bug	CODE REVIEW	P2	2026-06-10		Core - Product Specification	Component Dimension Rounding Error	indeterminate
+IQUOTE	IQUOTE-27514	Bug	Closed	P2	2026-06-10	Done	Core - Estimate	Saving Spec Template from Estimate with Layout - iQuote is trying to insert a new row into qttTMLayoutFormatOptionFolder with IDLayoutFormatOptionFolder = 4888, but a row with that ID already exists in the table.	done
+IQUOTE	IQUOTE-27504	Service Request	Blocked	P2	2026-06-09		Core - Estimate	xml job creator - Do not change the price of the estimate when using xml	indeterminate
+IQUOTE	IQUOTE-27490	Bug	Closed	P2	2026-06-09	Done	Integrations - PrintFlow	iQUOTE & Printflow  field length	done
+IQUOTE	IQUOTE-27488	Service Request	Open	P4	2026-06-09		Core - Engineering Calc	Job 1023806 - Second cutting task after Rotator	new
+IQUOTE	IQUOTE-27478	Bug	Closed	P3	2026-06-05	Fixed	Core - Estimate	iQuote Estimate Title Different Than Quote Description	done
+IQUOTE	IQUOTE-27477	Bug	Closed	P3	2026-06-05	Withdrawn	Integrations - Foundation	Job not exporting, stuck at "In Progress"	done
+IQUOTE	IQUOTE-27474	Bug	In Progress	P2	2026-06-03		IPlan (OP)	Dropped File Attachments from Smartnotes	indeterminate
+IQUOTE	IQUOTE-27473	Bug	Closed	P3	2026-06-03	Done	Core - Engineering Calc	iQuote error "Invalid pIDPS - [TXqttSNPSCtrl.GetIDCustomer]" after creating a new Option BUG?	done
+IQUOTE	IQUOTE-27455	Bug	Closed	P2	2026-06-02	Done	Integrations - PrintFlow	iQuote Earliest Start Date changes not getting updated on PF4D  PPO updates	done
+IQUOTE	IQUOTE-27454	Bug	Closed	P3	2026-06-01	No Fix	Core - Product Specification	Bug - Versioning a Double Web Job	done
+IQUOTE	IQUOTE-27453	Service Request	Ready for Review	P2	2026-06-01		Core - Estimate	RRD  Forms & Lables Integrated label & Collating	indeterminate
+IQUOTE	IQUOTE-27449	Design Flaw	Ready for Development	P2	2026-05-30		Core - Estimate	Association Ink & Coating Issue	indeterminate
+IQUOTE	IQUOTE-27448	Bug	Closed	P3	2026-05-29	Done	Core - Engineering Calc	Color Plannings does not load pages	done
+IQUOTE	IQUOTE-27447	Bug	Open	P4	2026-05-29		General Functions and Registers	DB error in Sales Order    Unable to process your request due to a database issue. Please contact support if the problem persists.	new
+IQUOTE	IQUOTE-27445	Design Flaw	Open	P2	2026-05-29		Core - Estimate	Version & Color Def. Naming on RFQ Spreadsheet Import	new
+IQUOTE	IQUOTE-27439	Service Request	Open	P3	2026-05-28		Core - Engineering Calc	Double-Sided Tape and Folding	new
+IQUOTE	IQUOTE-27428	Service Request	Closed	P2	2026-05-26	Done	Core - Engineering Calc	Double Web - does not account parallels in the number of pieces on the sheet - number of Elements / cycle is wrong	done
+IQUOTE	IQUOTE-27427	Bug	Closed	P3	2026-05-26	Won't Fix	Core - Records / General Functions	Multiple Mail Drops - Task  ID's changing in iQuote sending tasks as new for completed job to Printflow	done
+IQUOTE	IQUOTE-27406	Service Request	Closed	P3	2026-05-21	Done	Core - Estimate	Create generic characteristic to ignore factors for miminum machine  speed	done
+IQUOTE	IQUOTE-27404	Service Request	Closed	P2	2026-05-21	No Fix	Core - Reports	DM Detail Report inaccurate when versioning	done
+IQUOTE	IQUOTE-27395	Service Request	Open	P2	2026-05-20		General Functions and Registers	Uncaught Error Message when logging into iQuote from customization	new
+IQUOTE	IQUOTE-27393	Bug	Closed	P2	2026-05-20	Done	Integrations - Foundation	iQuote job quantity change syncing incorrect Cost Type values in Process Production Order	done
+IQUOTE	IQUOTE-27390	Bug	Closed	P2	2026-05-19	Done	Core - Estimate	iQuote: Cost Item Fixed Margins in Service Price LIst	done
+IQUOTE	IQUOTE-27381	Bug	Closed	P2	2026-05-15	Invalid	Core - Estimate	Multi-Web Less than 6.5" width (iQ238)	done
+IQUOTE	IQUOTE-27376	Bug	Closed	P3	2026-05-14	Done	Core - Production Order	iQuote Job -> Event -> Task does not show all components	done
+IQUOTE	IQUOTE-27375	Bug	Returned for Rework	P3	2026-05-14		General Functions and Registers	Add Extra version, promised date not updated	indeterminate
+IQUOTE	IQUOTE-27374	Service Request	Closed	P2	2026-05-14	Won't Do	Integrations - PrintFlow	iQuote - PF Classic to  PrintFlow 4D by Plant	done
+IQUOTE	IQUOTE-27373	Design Flaw	Open	P3	2026-05-14		General Functions and Registers	Additional Lamination - Coverage Area Only	new
+IQUOTE	IQUOTE-27372	Service Request	Closed	P4	2026-05-14	Done	Framework	iQuote Database Table/Field Reference - Inventory Item	done
+IQUOTE	IQUOTE-27362	Bug	Closed	P3	2026-05-13	Done	Core - Estimate	Trying to Save Duplicate Estimate Request w Open Estimate	done
+IQUOTE	IQUOTE-27359	Bug	Closed	P3	2026-05-12	Done	Core - Estimate	XML Job Creator - Could not process Acknowledgement: "Object reference not set to an instance of an object" version - 13.1.5.009	done
+IQUOTE	IQUOTE-27358	Bug	Closed	P2	2026-05-12	Done	Core - Estimate	Foreign Key constraint Error - FKengTMRcCmpCH_IdRcCH	done
+IQUOTE	IQUOTE-27341	Bug	Ready for QA	P2	2026-05-08		Core - Production Order	12.1 iQuote planned activity time not matching  PF4D Start Time	indeterminate
+IQUOTE	IQUOTE-27340	Design Flaw	Blocked	P2	2026-05-08		Core - Engineering Calc	iQuote does not generate envelope cost line unless inventory item is linked	indeterminate
+IQUOTE	IQUOTE-27332	Bug	Closed	P3	2026-05-08	Done	Integrations - PrintFlow	iQuote will not allow me to disconnect users	done
+IQUOTE	IQUOTE-27318	Design Flaw	Ready for Integration	P2	2026-05-06	Done	Integrations - Foundation	CSR User Creation mismatch links between iQuote x Monarch	done
+IQUOTE	IQUOTE-27315	Bug	Closed	P2	2026-05-05	Done	Core - Estimate	Missing Setup Time within negotiation screen	done
+IQUOTE	IQUOTE-27309	Bug	Closed	P2	2026-05-05	Done	Core - Estimate	Price Service xml - Always adding "#1" in front of the description of the component	done
+IQUOTE	IQUOTE-27307	Bug	Closed	P3	2026-05-04	Done	Core - Engineering Calc	IMPORT SHIP - Duplicate Ship Lines on Spreadsheet Import	done
+IQUOTE	IQUOTE-27306	Bug	Blocked	P3	2026-05-04		Core - Estimate	iQuote changing price of estimate when moving from status In Proposal to Make estimates	indeterminate
+IQUOTE	IQUOTE-27295	Service Request	In Progress	P2	2026-04-30		Integrations - Foundation	iQuote to Monarch job synchronization time taking multiple minutes.	indeterminate
+IQUOTE	IQUOTE-27294	Bug	Closed	P2	2026-04-30	Done	Core - Estimate	iQuote planning or send to Monarch throw error	done
+IQUOTE	IQUOTE-27292	Service Request	Open	P4	2026-04-29		Core - Engineering Calc	iQuote Engineering (2up Cutting)	new
+IQUOTE	IQUOTE-27291	Bug	Closed	P2	2026-04-29	Duplicate	Core - Production Order	Mounting with association - iQuote does not recalculate the job engineering, after user changes the component name description	done
+IQUOTE	IQUOTE-27290	Bug	Closed	P2	2026-04-28	Done	Core - Production Order	Mounting with association - iQuote does not recalculate the job engineering, after user changes the component name description	done
+IQUOTE	IQUOTE-27289	Bug	VERIFIED	P3	2026-04-28		Core - Engineering Calc	iQuote calculating cutting that is not required	new
+IQUOTE	IQUOTE-27264	Bug	Closed	P4	2026-04-22	Done	Core - Records / General Functions	iQuote v13.1.4.016 License warning not getting removed with valid licensing	done
+IQUOTE	IQUOTE-27257	Bug	Closed	P3	2026-04-21	Done	Core - Estimate	Unable to Cancel Estimates	done
+IQUOTE	IQUOTE-27256	Bug	Open	P4	2026-04-21		iCRM	User Issue with Quantity / Delivery tab	new
+IQUOTE	IQUOTE-27247	Service Request	Closed	P3	2026-04-17	Done	Core - Engineering Calc	Case Seatle Times, Estimate 5 .	done
+IQUOTE	IQUOTE-27246	Bug	Closed	P3	2026-04-17	Done	Core - Product Specification	iQuote Specification Templates overwrite not functioning	done
+IQUOTE	IQUOTE-27239	Bug	Ready for QA	P3	2026-04-16		Integrations - PrintFlow	Task links are not being properly generated or transmitted from iQuote to PrintFlow for inkjet/polybag tasks.	indeterminate
+IQUOTE	IQUOTE-27238	Service Request	Closed	P3	2026-04-16	Completed	Core - Engineering Calc	Issue: When Perfect Binding and there are more signatures than there are Pockets	done
+IQUOTE	IQUOTE-27226	Bug	Acceptance Testing	P3	2026-04-14		Core - Tooling	iQuote Die Window Filter changes	indeterminate
+IQUOTE	IQUOTE-27225	Design Flaw	Open	P2	2026-04-14		IPlan (OP)	Signature Detail and Versions Issue in iQuote	new
+IQUOTE	IQUOTE-27221	Bug	Closed	P3	2026-04-14	Done	Core - Estimate	iQuote Product/Engineering Pages Print Icon Does Not Work	done
+IQUOTE	IQUOTE-27210	Bug	Closed	P3	2026-04-14	Done	General Functions and Registers	Multiple closed iQuote Sessions retaining consuming Licensing 	done
+IQUOTE	IQUOTE-27198	Bug	Closed	P2	2026-04-11	Done	Core - Estimate	Minimum Cost set to Zero Starting Qty, applies the same Minimum cost to all Qty Ranges.	done
+IQUOTE	IQUOTE-27197	Bug	Closed	P2	2026-04-11	Done	Core - Estimate	Import upload is wiping out the Minimum Cost	done
+IQUOTE	IQUOTE-27196	Service Request	Closed	P2	2026-04-11	No Fix	Core - Estimate	Freeport iQuote engineering calculation crash server service	done
+IQUOTE	IQUOTE-27187	Bug	Blocked	P2	2026-04-10		Core - Estimate	iQuote Layout Optimization  calculation issues	indeterminate
+IQUOTE	IQUOTE-27184	Bug	Closed	P3	2026-04-10	Done	Core - Engineering Calc	System calculating unnecessary cutting for the Cloth	done
+IQUOTE	IQUOTE-27182	Bug	Closed	P2	2026-04-10	Done	Core - Estimate	Minimum cost is not displaying in the Substrate Cost export report.	done
+IQUOTE	IQUOTE-27177	Bug	Closed	P2	2026-04-09	Done	Core - Estimate	Engineering Cycles by Element Incorrect using Esko layout with die layout including number up	done
+IQUOTE	IQUOTE-27171	Service Request	Blocked	P4	2026-04-09		IPlan (OP)	Make Run Name editable and visible	indeterminate
+IQUOTE	IQUOTE-27169	Bug	Closed	P2	2026-04-08	Done	Core - Estimate	Substrate Type > Raw material active boolean not saved	done
+IQUOTE	IQUOTE-27678	Bug	Open	P2	2026-04-08		Integrations - AutoCount	Multi-Product is getting created for a single outfeed AC4D machine.	new
+IQUOTE	IQUOTE-27160	Bug	Closed	P3	2026-04-07	Done	Core - Production Order	iQuote Job -> Event -> Task does not show all components	done
+IQUOTE	IQUOTE-27151	Bug	Closed	P2	2026-04-03	Done	Core - Estimate	Zebra - Backport to 11.1.3.x of iQuote-20052 Fix (Cost Table Copy – Price by Range)	done
+IQUOTE	IQUOTE-27147	Bug	Closed	P3	2026-04-02	Done	Core - Production Order	Estimated versus planned costs are incorrect	done
+IQUOTE	IQUOTE-27146	Bug	Open	P4	2026-04-02		General Functions and Registers	Alerts on Desktop visible to all users	new
+IQUOTE	IQUOTE-27145	Bug	Closed	P4	2026-04-02	Done	Core - Estimate	Estimate with very long option title missing Status field	done
+IQUOTE	IQUOTE-27144	Bug	Closed	P3	2026-04-02	Done	Core - Estimate	iQuote is showing a wrong message in the Job when an User has only view access in a specific status	done
+IQUOTE	IQUOTE-27135	Bug	Open	P3	2026-04-01		Core - Engineering Calc;IPlan (OP)	Bindery functionalities does not validate properly the input size when the product is only able to calculate 2 up and double cut inline	new
+IQUOTE	IQUOTE-27117	Bug	Open	P4	2026-03-30		General Functions and Registers	Job 21798- Qty/Delivery Tab error - Uncaught Error: The time limit for this Job changing was exceeded. Please close the Job screen and open it again	new
+IQUOTE	IQUOTE-27096	Bug	Closed	P2	2026-03-27	Done	Core - Production Order	iQuote > Job > General >Planner Field entry getting removed on calulation/recalulations	done
+IQUOTE	IQUOTE-27092	Bug	Closed	P3	2026-03-26	Done	Core - Engineering Calc	BUG iQuote - Case Bind - Composition Detail - Factor/Fixed demand qty not working	done
+IQUOTE	IQUOTE-27077	Bug	Closed	P2	2026-03-24	Done	Core - Production Order	Blank BOD Export to Monarch - Due to special character encoding failure	done
+IQUOTE	IQUOTE-27073	Bug	Closed	P2	2026-03-24	Done	Core - Estimate	Alzamora - The system is not loading the file version during the search and does not display the correct view after selecting the CAD file	done
+IQUOTE	IQUOTE-27067	Bug	Open	P3	2026-03-24		Core - Production Order	Carton Die item does not allow being deactivated when associated with a Finished or Cancelled JOB	new
+IQUOTE	IQUOTE-27052	Bug	Closed	P3	2026-03-20	No Fix	Core - Engineering Calc	Page Numbering for Saddle Stitched type Work	done
+IQUOTE	IQUOTE-27048	Service Request	Closed	P3	2026-03-19	Done	Core - Engineering Calc	iQuote Half Fold Issues	done
+IQUOTE	IQUOTE-27044	Bug	Closed	P3	2026-03-18	Completed	Core - Estimate	Other costs - not allowing to overwrite qty informed by user	done
+IQUOTE	IQUOTE-27043	Service Request	Closed	P2	2026-03-18	Won't Do	Core - Estimate	Invalid pIDPS - [TXqttSNPSCtrl.GetIDCustomer] - error on Estimate	done
+IQUOTE	IQUOTE-27042	Bug	Closed	P2	2026-03-18	Done	Core - Estimate	Spreadsheet Template - Error message Input String	done
+IQUOTE	IQUOTE-27041	Bug	Closed	P2	2026-03-18	Done	Core - Estimate	Spreadsheet Template - Error Must implement in subclass.	done
+IQUOTE	IQUOTE-27040	Bug	Closed	P2	2026-03-18	Fixed	Core - Records / General Functions	iQuote is not reflecting the added modules or user licensing from eFlow.	done
+IQUOTE	IQUOTE-27039	Bug	Ready for QA	P2	2026-03-18		Core - Estimate	Spreadsheet Template - Combination Estimates	indeterminate
+IQUOTE	IQUOTE-27038	Bug	Closed	P2	2026-03-18	Done	Core - Estimate	Spreadsheet Template - Duplicate/copy the Spreadsheet Template	done
+IQUOTE	IQUOTE-27036	Bug	Closed	P2	2026-03-18	Done	Core - Estimate	Spreadsheet Template - Packaging	done
+IQUOTE	IQUOTE-27032	Service Request	Closed	P3	2026-03-17	No Fix	General Functions and Registers	Value Add and Contribution Calculations	done
+IQUOTE	IQUOTE-27031	Service Request	Ready for Review	P4	2026-03-17		Proposal Reports	Proposal - Substrate weight/grammage missing	indeterminate
+IQUOTE	IQUOTE-27030	Bug	Closed	P3	2026-03-17	Done	General Functions and Registers	Unable to save Environment Record	done
+IQUOTE	IQUOTE-27018	Bug	Closed	P2	2026-03-17	Fixed	Framework	13.1 Over / Under on Qty & Delivery Chevron - Under Spelled Wrong	done
+IQUOTE	IQUOTE-27006	Bug	Closed	P2	2026-03-16	Done	Integrations - eCRM	iQuote Prospects with Monarch IDs	done
+IQUOTE	IQUOTE-26995	Bug	Closed	P3	2026-03-13	Done	Core - Estimate	Spreadsheet import - Formula Column in RFQ only shows up on last line item	done
+IQUOTE	IQUOTE-26994	Bug	Closed	P2	2026-03-13	Done	IPlan (OP)	iQuote error on calculating: TXqttps.GetContext (PSContext not initialized)	done
+IQUOTE	IQUOTE-26992	Bug	READY FOR BUILD	P3	2026-03-13		Core - Engineering Calc	Informed Substrate Format Size 3 decimal places issue	indeterminate
+IQUOTE	IQUOTE-26991	Bug	Open	P4	2026-03-12		General Functions and Registers	Job Statuses for all objects showing in every object search	new
+IQUOTE	IQUOTE-26985	Service Request	Closed	P3	2026-03-12	Withdrawn	General Functions and Registers	Error: Index was outside the bounds of the array.	done
+IQUOTE	IQUOTE-26983	Bug	Open	P4	2026-03-11		Core - Estimate	Versioning issue - pages in job	new
+IQUOTE	IQUOTE-26980	Service Request	Open	P4	2026-03-11		General Functions and Registers	Document Link URL	new
+IQUOTE	IQUOTE-26977	Bug	Closed	P2	2026-03-09	Done	Core - Estimate	Deactivated Cost Lines in Production Group Still Calculating Cost	done
+IQUOTE	IQUOTE-26976	Bug	Closed	P4	2026-03-09	Done	General Functions and Registers	Default Window Order	done
+IQUOTE	IQUOTE-26958	Bug	Closed	P3	2026-03-05	Done	Core - Production Order	12.1 Job Will Not Generate Sub-Job BOD Sync Message	done
+IQUOTE	IQUOTE-26951	Bug	Closed	P2	2026-03-05	Fixed	Integrations - Printstream	 (Feature Category)ProcessField fails to process within iQuote from PrintStream	done
+IQUOTE	IQUOTE-26950	Bug	Open	P4	2026-03-05		General Functions and Registers	Email Subject line	new
+IQUOTE	IQUOTE-26944	Bug	Closed	P2	2026-03-04	Done	Core - Records / General Functions	iQuote states no license found but eFlow licensed is digested	done
+IQUOTE	IQUOTE-26943	Service Request	Closed	P2	2026-03-04	Done	General Functions and Registers	iQuote.OPE.engSEngine.exe  Memory Consumption Crashing	done
+IQUOTE	IQUOTE-26938	Service Request	Closed	P2	2026-03-04	Fixed	General Functions and Registers	CLONE - iQuote is not showing MDSF sales order	done
+IQUOTE	IQUOTE-26936	Service Request	Closed	P3	2026-03-03	Done	Integrations - PrintFlow	Production information not populating	done
+IQUOTE	IQUOTE-26925	Bug	Closed	P2	2026-03-03	Cannot Reproduce	Core - Production Order	Duplicate Form 1 - Incorrect Updates (delete missing)  From iQuote -> PrintFlow	done
+IQUOTE	IQUOTE-26924	Service Request	Open	P2	2026-03-02		Core - Estimate	DB Compatibility Levels	new
+IQUOTE	IQUOTE-26923	Bug	Closed	P2	2026-03-02	Fixed	Core - Production Order	The server crashes when copying data from the JOB (OP) to the EP	done
+IQUOTE	IQUOTE-26922	Bug	Closed	P3	2026-03-02	Done	Core - Production Order	Error editing existing jobs: An item with the same key has already been added.  Key: 23	done
+IQUOTE	IQUOTE-26917	Bug	Open	P4	2026-03-02		General Functions and Registers	Cancel or Delete Events Fails	new
+IQUOTE	IQUOTE-26897	Bug	Closed	P2	2026-02-26	Done	Core - Estimate	RFQ submitted via Price Services XML template, estimate not adjusting fold dimensions vs flat	done
+IQUOTE	IQUOTE-26893	Bug	Ready for QA	P3	2026-02-25		Integrations - Foundation	Foundation to iQuote Customer's Country China integration	indeterminate
+IQUOTE	IQUOTE-26891	Bug	Closed	P3	2026-02-24	Expired	Core - Estimate	Quote Letter description in mm when using the characteristic Format Supllied	done
+IQUOTE	IQUOTE-26890	Bug	Closed	P2	2026-02-24	No Fix	Core - Estimate	iQuote adding additional cutting not required when estimate created with Format Mailing and cutting margin	done
+IQUOTE	IQUOTE-26874	Service Request	Closed	P3	2026-02-24	No Fix	Core - Estimate	Estimate - not possible to change the customer because this Estimate  was already send to production ( allow to change customer when foundation integration is active permissions enabled)	done
+IQUOTE	IQUOTE-26873	Bug	Closed	P3	2026-02-24	No Fix	Integrations - PrintFlow	iQuote / Job Properties Integration - First Delivery Date not being send instead job due date used	done
+IQUOTE	IQUOTE-26872	Bug	Closed	P2	2026-02-23	Fixed	General Functions and Registers	iQuote Discount/Margin changes after new option created	done
+IQUOTE	IQUOTE-26870	Bug	Closed	P3	2026-02-23	Fixed	Core - Engineering Calc	Error when loading mfg file	done
+IQUOTE	IQUOTE-26863	Bug	Closed	P3	2026-02-21	Fixed	Core - Estimate	iQuote versioning estimate -  fixed setup or rep setup time changing by 1 or 2 minutes after the desired value is entered	done
+IQUOTE	IQUOTE-26862	Bug	Closed	P2	2026-02-21	Done	Core - Product Specification	Aggregation Type Field – Changes on one version changes the value for the rest of the versions	done
+IQUOTE	IQUOTE-26861	Bug	Closed	P2	2026-02-21	Fixed	General Functions and Registers	IQuote opening specific job (93087) using all server memory	done
+IQUOTE	IQUOTE-26860	Service Request	Closed	P3	2026-02-20	Fixed	Core - Engineering Calc	iQuote DB Back Up  For  Folding Scheme/Association will not work for this Press Product	done
+IQUOTE	IQUOTE-26856	Bug	Closed	P3	2026-02-20	Done	Core - Production Order	pVSOShipTo is null. [SrdVSOContainerBuilder.AddContainerDataFromSOContainer]	done
+IQUOTE	IQUOTE-26852	Bug	Closed	P3	2026-02-20	Cancelled	Core - Production Order	iQuote Shipping Details Products in the Shipping Screen BUG	done
+IQUOTE	IQUOTE-26851	Bug	Closed	P3	2026-02-20	Done	Core - Production Order	BUG - Qty and Shipping Tab at Job Level	done
+IQUOTE	IQUOTE-26850	Bug	Closed	P3	2026-02-20	Done	Core - Production Order	BUG - International Shipping Details Show as Default	done
+IQUOTE	IQUOTE-26849	Bug	Closed	P2	2026-02-19	Fixed	Core - Production Order	BOD Export Data is taking 5 to 29 min to complete per task	done
+IQUOTE	IQUOTE-26846	Bug	Closed	P2	2026-02-19	Fixed	Integrations - PrintFlow	'BlockPlan' - PF4D Property not appearing in the Production Order XML	done
+IQUOTE	IQUOTE-26845	Service Request	Open	P3	2026-02-19		iWorkflow	engineering route	new
+IQUOTE	IQUOTE-26843	Service Request	Closed	P3	2026-02-18	Done	Core - Production Order	iQuote Doesn't acknowledge Monarch Production Order	done
+IQUOTE	IQUOTE-26840	Bug	Closed	P3	2026-02-18	Fixed	Core - Engineering Calc	Half Fold is not working inline	done
+IQUOTE	IQUOTE-26833	Bug	Closed	P1	2026-02-17	Fixed	Core - Estimate	iQuote Service Stopped	done
+IQUOTE	IQUOTE-26829	Bug	Open	P4	2026-02-16		Core - Records / General Functions	iQuote System Down After attempting to apply workflow for RFQ notifications	new
+IQUOTE	IQUOTE-26828	Bug	Closed	P3	2026-02-16	Done	iQuote	Cloth allocations - WE need a call with someone who can help us look that cloth allocations and cuts	done
+IQUOTE	IQUOTE-26823	Bug	Closed	P2	2026-02-13	Withdrawn	Core - Estimate	Wear Plates not calculating correctly when versions are added.	done
+IQUOTE	IQUOTE-26822	Bug	Open	P2	2026-02-13		Radius Integrations: iQuote	Error reported importing substrate costs for Ajax	new
+IQUOTE	IQUOTE-26821	Bug	Closed	P2	2026-02-13	Fixed	General Functions and Registers	Job 06116 Error "An item with the same key has already been added. Key: " when attempting to change status	done
+IQUOTE	IQUOTE-26820	Service Request	Closed	P3	2026-02-13	Withdrawn	Radius Integrations: iQuote	Simplified Large Bid Report - multi pass hot foil material missing	done
+IQUOTE	IQUOTE-26804	Bug	Open	P2	2026-02-11		Radius Integrations: iQuote	Estimate showing unitary cost for a different currency to that in the estimate e.g. Estimate 19278	new
+IQUOTE	IQUOTE-26803	Bug	Open	P4	2026-02-11		iQuote	Triple window envelope engineering causing issues	new
+IQUOTE	IQUOTE-26802	Bug	In Progress	P3	2026-02-11		Core - Engineering Calc	iQuote: "1061 Backing Glue" Functionality Limitation?	indeterminate
+IQUOTE	IQUOTE-26795	Service Request	Closed	P2	2026-02-10	Done	Core - Estimate	RRD: iQuote DM Detailed LOQ - need the lettershop and packing costs combined,	done
+IQUOTE	IQUOTE-26794	Service Request	Closed	P2	2026-02-10	Fixed	Core - Estimate	Target price incorrectly displaying within custom letter of quote report in iQuote	done
+IQUOTE	IQUOTE-26788	Bug	Closed	P3	2026-02-09	Fixed	Core - Product Specification	iQuote Jobbing - Forest Certification info gets wiped out with a Recalculation	done
+IQUOTE	IQUOTE-26785	Bug	Closed	P3	2026-02-09	Withdrawn	Core - Production Order	Form Creation Type Default Selection Issue	done
+IQUOTE	IQUOTE-26784	Bug	Open	P2	2026-02-07		Integrations - Foundation	Unable to use iQuote Sub Job manager (Defined Subjob Structure)	new
+IQUOTE	IQUOTE-26781	Bug	Closed	P3	2026-02-06	Fixed	IPlan (OP)	Product name not updated within iQuote Quantity/Shipping Tab	done
+IQUOTE	IQUOTE-26774	Bug	Closed	P2	2026-02-06	Withdrawn	Radius Integrations: iQuote	Post Go-Live issue: Work center push from Radius	done
+IQUOTE	IQUOTE-26767	Bug	Closed	P2	2026-02-04	Fixed	Core - Estimate	iQuote - PO Req Issue	done
+IQUOTE	IQUOTE-26765	Service Request	Open	P3	2026-02-04		Radius Integrations: iQuote	Report Development - CAD Report	new
+IQUOTE	IQUOTE-26757	Bug	Closed	P3	2026-02-04	Cannot Reproduce	Core - Estimate	Route more expansive when running 2 products out of Webpress	done
+IQUOTE	IQUOTE-26746	Bug	Closed	P2	2026-02-03	Fixed	Core - Production Order	When we import MFG into the tooling, the layout (image) measure information is not in inches	done
+IQUOTE	IQUOTE-26735	Bug	Closed	P2	2026-02-02	Fixed	General Functions and Registers	Esko Integration - When using Spanish language, the dimensions of the ARD File do not load correctly.	done
+IQUOTE	IQUOTE-26723	Service Request	Open	P3	2026-02-02		Radius Integrations: iQuote	Add dimensions to NA Quote Letters	new
+IQUOTE	IQUOTE-26722	Service Request	Closed	P2	2026-02-02	No Fix	Radius Integrations: iQuote	Die Layout dimensions and Image do not resemble 1 up or Artios CAD image	done
+IQUOTE	IQUOTE-26721	Service Request	Ready for Review	P2	2026-01-30		Core - Engineering Calc	iQuote changes the packaging when using versioning	indeterminate
+IQUOTE	IQUOTE-26720	Bug	Closed	P2	2026-01-30	Fixed	Core - Production Order	When we import MFG into the tooling, the information is incorrect.	done
+IQUOTE	IQUOTE-26719	Service Request	Closed	P2	2026-01-30	No Fix	Core - Estimate	Value Add % and Value Add $$ not showing in quotes - data correction	done
+IQUOTE	IQUOTE-26718	Bug	Closed	P3	2026-01-30	Done	Core - Costs / Price Table	iQuote - Bug with calculation for Margin %	done
+IQUOTE	IQUOTE-26707	Bug	Closed	P3	2026-01-29	Duplicate	Core - Production Order	If you change the Inventory item description via integration or manually  , the Carton Box Raw material description would be updated to match the Inventory item description	done
+IQUOTE	IQUOTE-26705	Bug	Closed	P2	2026-01-28	Withdrawn	Core - Engineering Calc	Run quantity calculating wrong in a estimate with multiple version	done
+IQUOTE	IQUOTE-26703	Bug	Closed	P3	2026-01-28	Fixed	Core - Estimate	Error while processing request - [Missing configuration: Standard status to cancel the estimate]	done
+IQUOTE	IQUOTE-26698	Bug	Closed	P2	2026-01-27	Fixed	Core - Production Order	Changes to the inventory item record unexpectedly modify the description of the Raw Materials record	done
+IQUOTE	IQUOTE-26695	Service Request	Closed	P2	2026-01-27	Done	Core - Reports	Proposal showing Portuguese for some reason	done
+IQUOTE	IQUOTE-26694	Bug	Closed	P3	2026-01-27	No Change	General Functions and Registers	Prices have changed dialog missing no appearing for estimate 	done
+IQUOTE	IQUOTE-26691	Service Request	Closed	P2	2026-01-26	Done	Core - Estimate	Estimate 27808 -  in Making Estimate but Cannot Make Changes within product tab	done
+IQUOTE	IQUOTE-26685	Bug	Closed	P3	2026-01-23	Done	Core - Estimate	Missing Substrates for - C2S - 10pt, 12pt, etc. Tango missing stock. Stocks have been created and used in previous estimates, today they are gone	done
+IQUOTE	IQUOTE-26684	Bug	Closed	P2	2026-01-22	Fixed	Core - Estimate	Use the description provided as the product name as version name	done
+IQUOTE	IQUOTE-26683	Bug	Closed	P3	2026-01-22	Duplicate	Core - Engineering Calc	Manual Run Definition not translating to Engineering	done
+IQUOTE	IQUOTE-26682	Bug	Closed	P2	2026-01-22	Fixed	Core - Estimate	iQuote calculates wrong number up when web press roll > roll + finishing sheeter with total cut	done
+IQUOTE	IQUOTE-26681	Bug	Closed	P2	2026-01-22	Fixed	Radius Integrations: iQuote	Duplicate Grammage stopping editing of substrate type	done
+IQUOTE	IQUOTE-26680	Bug	Closed	P2	2026-01-22	No Fix	Core - Estimate	iQuote Stock Cost displays as 0 in estimate 181	done
+IQUOTE	IQUOTE-26677	Bug	Closed	P2	2026-01-21	Fixed	Core - Estimate	XML Job Creator - Could not process Acknowledgement: Object reference not set to an instance of an object	done
+IQUOTE	IQUOTE-26671	Bug	Closed	P2	2026-01-21	Fixed	Core - Production Order	BOD Export Data is taking 5 to 29 min to complete per task	done
+IQUOTE	IQUOTE-26655	Bug	TRIAGE REQUIRED	P2	2026-01-19		Core - Records / General Functions	The Disposal format is created incorrectly when using the Format Model.	new
+IQUOTE	IQUOTE-26642	Service Request	Closed	P2	2026-01-15	Done	Core - Production Order	Backport request for version latam 12.0.1  - The fixed ticket: IQUOTE-25958 - Backport	done
+IQUOTE	IQUOTE-26641	Service Request	Closed	P2	2026-01-15	Specification Change	iQuote	Error in record of Production Group [ PM2 - Asitrade ]	done
+IQUOTE	IQUOTE-26635	Bug	Closed	P2	2026-01-15	Fixed	Core - Estimate	12.1 - RFQ Import Template Throwing Error - Must implement in subclass. [TXqttFMParser.GetDescriptorMode]"	done
+IQUOTE	IQUOTE-26620	Service Request	Closed	P2	2026-01-13	Fixed	Core - Records / General Functions	Customer needs to add information into database to implement Postal UK Smart Object	done
+IQUOTE	IQUOTE-26616	Bug	Closed	P3	2026-01-13	Done	Integrations - Foundation	Basis Amount in Production Order Line does not change as per currency while duplicating a job. 	done
+IQUOTE	IQUOTE-26555	Service Request	Closed	P3	2026-01-09	Fixed	Core - Engineering Calc	(2) - Folding Scheme/Association will not work for this Press Product	done
+IQUOTE	IQUOTE-26554	Bug	Closed	P3	2026-01-09	Fixed	Core - Engineering Calc	Manual Run Definition not translating to Engineering	done
+IQUOTE	IQUOTE-26553	Bug	Closed	P3	2026-01-09	No Fix	Core - Estimate	Incorrect Weight Calculation 50# vs 60# Offset	done
+IQUOTE	IQUOTE-26552	Bug	Closed	P4	2026-01-09	Fixed	Core - Production Order	Problems with the automatic status change 	done
+IQUOTE	IQUOTE-26547	Bug	Closed	P3	2026-01-08	No Fix	Core - Costs / Price Table	Delta Print Group: Substrate costs – Format – Other Fields – can’t be detailed out on 70,80,100	done
+IQUOTE	IQUOTE-26546	Bug	Closed	P3	2026-01-08	Done	Core - Production Order	iQuote - Planner Field Clears on Recalculation	done
+IQUOTE	IQUOTE-31017	Service Request	Open	P2	2026-01-08			iQuote / Monarch Task Sync - New Tasks Created	new
+IQUOTE	IQUOTE-26542	Bug	Closed	P2	2026-01-08	Fixed	Core - Product Specification	Currency conversion shows incorrect values in Currency Quotation and Currency calculation	done
+IQUOTE	IQUOTE-26532	Bug	Closed	P2	2026-01-07	Fixed	Core - Estimate	Job not syncing to Monarch - debug required 	done
+IQUOTE	IQUOTE-26527	Service Request	Closed	P2	2026-01-07	Fixed	Core - Records / General Functions	TSS  Env. K  iQuote v13.1 upgrade error 	done
+IQUOTE	IQUOTE-26518	Bug	Closed	P2	2026-01-06	No Fix	Core - Engineering Calc	Cannot Select 35" paper in Engineering	done
+IQUOTE	IQUOTE-26511	Service Request	Closed	P2	2026-01-05	Fixed	Core - Engineering Calc	(1) - Dev Analysis - Improve in the Folding Scheme Setup	done
+IQUOTE	IQUOTE-26505	Bug	Closed	P3	2026-01-02	Done	Integrations - PrintFlow	iQ not sending Printflow Form Due Dates when using Gang Association Layouts	done
+IQUOTE	IQUOTE-26504	Bug	Closed	P3	2026-01-02	Fixed	Core - Product Specification	12.1 Can't Edit Characteristic - Spec cannot be save in two packages type changes. Error	done
+IQUOTE	IQUOTE-26503	Bug	Closed	P3	2026-01-02	Not a bug	Core - Estimate	Only if Required - Substrates are Created in All Plants	done
