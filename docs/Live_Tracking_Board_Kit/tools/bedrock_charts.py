@@ -549,7 +549,9 @@ def upload(page_id, path):
     name = os.path.basename(path)
     content = open(path, "rb").read()
     q = urllib.parse.quote(name)
-    found = api("GET", f"/wiki/rest/api/content/{page_id}/child/attachment?filename={q}")
+    # v1 GET child/attachment is retired (410) on this site; v2 lists attachments. v1 POST upload still works.
+    found = api("GET", f"/wiki/api/v2/pages/{page_id}/attachments?filename={q}")
+    found["results"] = [a for a in found.get("results", []) if a.get("title") == name]
     body, hdr = multipart(name, content)
     if found.get("results"):
         att = found["results"][0]["id"]

@@ -907,11 +907,12 @@ def build_html(data, res_by_product, actuals, hist, today, defects, uncounted=No
 
 
 def publish(page_id, body_html):
-    cur = bc.api("GET", f"/wiki/rest/api/content/{page_id}?expand=version")
-    payload = {"id": page_id, "type": "page", "title": cur["title"],
+    # v1 GET/PUT content is retired (410) on this site; use the v2 pages API.
+    cur = bc.api("GET", f"/wiki/api/v2/pages/{page_id}")
+    payload = {"id": page_id, "status": "current", "title": cur["title"],
                "version": {"number": cur["version"]["number"] + 1, "message": "Daily snapshot (page builder)"},
-               "body": {"storage": {"value": body_html, "representation": "storage"}}}
-    res = bc.api("PUT", f"/wiki/rest/api/content/{page_id}", payload)
+               "body": {"representation": "storage", "value": body_html}}
+    res = bc.api("PUT", f"/wiki/api/v2/pages/{page_id}", payload)
     return res["version"]["number"]
 
 
