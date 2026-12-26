@@ -193,6 +193,42 @@
       "automated": 3007,
       "open_defects": 49,
       "found_defects": 55
+    },
+    "2026-12-23": {
+      "Monarch Playwright": 1260,
+      "Monarch TestComplete": 203,
+      "iQuote Playwright": 870,
+      "iQuote TestComplete": 97,
+      "automated": 3122,
+      "open_defects": 50,
+      "found_defects": 56
+    },
+    "2026-12-24": {
+      "Monarch Playwright": 1224,
+      "Monarch TestComplete": 201,
+      "iQuote Playwright": 854,
+      "iQuote TestComplete": 97,
+      "automated": 3195,
+      "open_defects": 50,
+      "found_defects": 56
+    },
+    "2026-12-25": {
+      "Monarch Playwright": 953,
+      "Monarch TestComplete": 201,
+      "iQuote Playwright": 853,
+      "iQuote TestComplete": 97,
+      "automated": 3467,
+      "open_defects": 50,
+      "found_defects": 56
+    },
+    "2026-12-26": {
+      "Monarch Playwright": 904,
+      "Monarch TestComplete": 201,
+      "iQuote Playwright": 853,
+      "iQuote TestComplete": 97,
+      "automated": 3516,
+      "open_defects": 50,
+      "found_defects": 56
     }
   },
   "note": "30 Nov: 70 Monarch test cases had no tool label. On 1 Dec, 69 were labelled TestComplete and 1 Playwright, which is why Monarch TestComplete rose from 128 to 197."
