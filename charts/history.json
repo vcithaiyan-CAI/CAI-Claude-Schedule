@@ -222,11 +222,20 @@
       "found_defects": 56
     },
     "2026-12-26": {
-      "Monarch Playwright": 904,
-      "Monarch TestComplete": 201,
+      "Monarch Playwright": 880,
+      "Monarch TestComplete": 196,
       "iQuote Playwright": 853,
       "iQuote TestComplete": 97,
-      "automated": 3516,
+      "automated": 3546,
+      "open_defects": 50,
+      "found_defects": 56
+    },
+    "2026-12-28": {
+      "Monarch Playwright": 802,
+      "Monarch TestComplete": 196,
+      "iQuote Playwright": 771,
+      "iQuote TestComplete": 97,
+      "automated": 3706,
       "open_defects": 50,
       "found_defects": 56
     }
