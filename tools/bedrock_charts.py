@@ -62,7 +62,14 @@ PLAN = {
         people={"Playwright": ["Rajesh", "Dhanraj"], "TestComplete": ["Gopi"]},
         end="29 Jan 2027"),
 }
-RATE = {"Playwright": (30, 40), "TestComplete": (10, 15)}  # per person per day: plan, target
+# Per person per day: plan, target. Set per product so one product's plan does not change the other.
+# iQuote (1 Dec 2026 re-plan): 20 a person a day puts the Playwright plan line at 40 a day, which finishes
+# 704 test cases by 29 Jan (18 working days); 6 a day puts TestComplete at 6 a day for 99 test cases.
+RATE = {
+    # Monarch Playwright plan 14 a person (team 42): 714 test cases finish in 17 working days, by 28 Jan (on or before 29 Jan).
+    "Monarch": {"Playwright": (14, 40), "TestComplete": (10, 15)},
+    "iQuote": {"Playwright": (20, 20), "TestComplete": (6, 6)},
+}
 OFFLINE_COUNTS = {
     "Monarch": {"Playwright": (3106, 14), "TestComplete": (197, 0)},
     "iQuote": {"Playwright": (1267, 0), "TestComplete": (146, 0)},
@@ -159,7 +166,7 @@ def compute(product, counts):
         total, auto = counts[product][tool]
         start = total - auto
         n = len(people)
-        rp, rt = RATE[tool][0] * n, RATE[tool][1] * n
+        rp, rt = RATE[product][tool][0] * n, RATE[product][tool][1] * n
         # The plan must finish by the end date: raise the rate if needed, using the working days still left.
         left = len(work_days(max(datetime.date.today(), EXEC_START[product]), END_DATE[product])) or 1
         rp = max(rp, math.ceil(start / left))

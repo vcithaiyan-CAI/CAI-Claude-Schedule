@@ -242,9 +242,9 @@
     "2026-12-29": {
       "Monarch Playwright": 714,
       "Monarch TestComplete": 192,
-      "iQuote Playwright": 704,
+      "iQuote Playwright": 703,
       "iQuote TestComplete": 99,
-      "automated": 3835,
+      "automated": 3836,
       "open_defects": 57,
       "found_defects": 63
     }
