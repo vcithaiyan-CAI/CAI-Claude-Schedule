@@ -66,7 +66,8 @@ PLAN = {
 # iQuote (1 Dec 2026 re-plan): 20 a person a day puts the Playwright plan line at 40 a day, which finishes
 # 704 test cases by 29 Jan (18 working days); 6 a day puts TestComplete at 6 a day for 99 test cases.
 RATE = {
-    "Monarch": {"Playwright": (30, 40), "TestComplete": (10, 15)},
+    # Monarch Playwright plan 14 a person (team 42): 714 test cases finish in 17 working days, by 28 Jan (on or before 29 Jan).
+    "Monarch": {"Playwright": (14, 40), "TestComplete": (10, 15)},
     "iQuote": {"Playwright": (20, 20), "TestComplete": (6, 6)},
 }
 OFFLINE_COUNTS = {

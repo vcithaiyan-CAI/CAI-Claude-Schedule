@@ -617,7 +617,7 @@ def build_html(data, res_by_product, actuals, hist, today, defects, uncounted=No
       "Playwright and TestComplete.</p>"
       "<p><strong>Window:</strong> Monarch execution Tue 1 Dec 2026 – Fri 29 Jan 2027 (31 working days) · iQuote "
       "Tue 1 Dec 2026 – Fri 29 Jan 2027 (31 working days) · 3 Dec, 21 Dec – 1 Jan and 14–15 Jan not counted.</p>"
-      "<p><strong>Goal rate (per person per day):</strong> Monarch: Playwright 30 plan, 40 target · TestComplete 10 plan, "
+      "<p><strong>Goal rate (per person per day):</strong> Monarch: Playwright 14 plan, 40 target · TestComplete 10 plan, "
       "15 target. iQuote: Playwright 20 plan, 20 target · TestComplete 6 plan, 6 target. The plan is raised where needed so it finishes inside the window (5-6 weeks); the team pace shown in each table is the plan pace actually used.</p>"
       "<p><strong>QA resources:</strong> Monarch: Playwright Chaitanya, Hemanth, Yogesh (3), TestComplete Vinay (1) · "
       "iQuote: Playwright Rajesh, Dhanraj (2), TestComplete Gopi (1). Team rate per day (plan, raised where needed / target): "
