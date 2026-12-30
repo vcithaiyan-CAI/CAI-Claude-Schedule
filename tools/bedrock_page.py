@@ -794,7 +794,7 @@ def build_html(data, res_by_product, actuals, hist, today, defects, uncounted=No
         [f"{unl} test cases have no tool label (Monarch {mp['unlabelled']}, iQuote {ip['unlabelled']})",
          "They are not in any burndown line",
          "Label each Playwright or TestComplete (list in the scope check at the bottom of the page)."],
-        ["Rates are Monarch's", "iQuote's plan may be wrong", "Confirm iQuote's pace after the first full week."],
+        ["iQuote's plan rates are above its current pace", "The 29 Jan finish needs the plan rate (Playwright 40, TestComplete 6 a day for the team)", "Confirm iQuote's pace after the first full week; add capacity if it stays below the plan rate."],
     ]
     if dstat["p12_open"]:
         risk_rows.append([f"{dstat['p12_open']} open P1–P2 defect(s) found by automation",
