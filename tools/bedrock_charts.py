@@ -169,7 +169,11 @@ def compute(product, counts):
         rp, rt = RATE[product][tool][0] * n, RATE[product][tool][1] * n
         # The plan must finish by the end date: raise the rate if needed, using the working days still left.
         left = len(work_days(max(datetime.date.today(), EXEC_START[product]), END_DATE[product])) or 1
-        rp = max(rp, math.ceil(start / left))
+        if tool == "Playwright":
+            # Playwright plan = the team pace that finishes the remaining work on the end date (29 Jan).
+            rp = math.ceil(start / left)
+        else:
+            rp = max(rp, math.ceil(start / left))
         rt = max(rt, rp)
         res[tool] = dict(start=start, rp=rp, rt=rt, people=people,
                          bp=burn(start, rp, days), bt=burn(start, rt, days))
