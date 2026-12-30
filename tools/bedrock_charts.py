@@ -176,17 +176,22 @@ def compute(product, counts):
         else:
             rp = max(rp, math.ceil(start / left))
         rt = max(rt, rp)
-        # The plan starts from today's open count, so each week's goal is its working days from today on.
-        # Weeks already past get a goal of 0; the holiday weeks stay 0 because they have no working days.
+        # Burndown and goal finish: the plan starts from today's open count at the plan rate.
+        today_days = days
+        # Weekly goal bars: the open count is spread over every plan working day from the first day of
+        # execution (1 Dec) to the end date, so the bars run from W1 and finish on or before 29 Jan.
         week_starts = [datetime.date.fromisoformat(s) for s in WEEK_STARTS[product]]
         wdays = []
         for i, s in enumerate(week_starts):
             e = (week_starts[i + 1] - datetime.timedelta(days=1)) if i + 1 < len(week_starts) \
                 else s + datetime.timedelta(days=6)
-            lo, hi = max(s, base), min(e, END_DATE[product])
+            lo, hi = max(s, EXEC_START[product]), min(e, END_DATE[product])
             wdays.append(len(work_days(lo, hi)) if lo <= hi else 0)
-        res[tool] = dict(start=start, rp=rp, rt=rt, people=people,
-                         bp=burn(start, rp, wdays), bt=burn(start, rt, wdays))
+        wk_rate = math.ceil(start / (sum(wdays) or 1))
+        # Fallback weekly bars from today's count; add_projection re-spreads them from the 1 Dec plan base.
+        res[tool] = dict(start=start, rp=rp, rt=rt, people=people, total=total, wdays=wdays,
+                         bp=burn(start, rp, today_days), bt=burn(start, rt, today_days),
+                         wk=burn(start, wk_rate, wdays))
     return res
 
 
@@ -276,6 +281,12 @@ def add_projection(product, res, act, today):
         before = sum(c for d, c in td.items() if D.fromisoformat(d) < starts[0])
         hi = starts[0] - ONE  # shown for every tool, even when 0, so the weekly total always matches the progress table
         r["prestart"] = dict(label=f"to {hi.day} {hi:%b}", lo="0000-01-01", hi=hi.isoformat(), actual=before)
+        # Weekly goal bars start from the 1 Dec plan base: every in-scope test case (including those added
+        # after 1 Dec) less the ones already automated before the plan started, spread over the plan's working days.
+        plan_total = r["total"] - before
+        rate = math.ceil(plan_total / (sum(r["wdays"]) or 1))
+        r["plan_total"], r["wk_rate"] = plan_total, rate
+        r["wk"] = burn(plan_total, rate, r["wdays"])
 
 
 def burndown_weeks(base, last):
@@ -366,7 +377,7 @@ def chart_weekly(out, product, res, snap):
     fig, axes = plt.subplots(1, 2, figsize=(19.2, 6.0), dpi=100)
     for ax, (tool, r) in zip(axes, res.items()):
         style(ax)
-        gp = [x for x, _ in r["bp"]]
+        gp = [x for x, _ in r["wk"]]
         actual = r.get("actual_weeks") or [None] * len(labels)
         lbls = labels
         pre = r.get("prestart")
@@ -409,7 +420,7 @@ def chart_qa(out, product, res, snap):
     xs = list(range(len(labels)))
     rows = []
     for tool, r in res.items():
-        parts = [split(x, len(r["people"])) for x, _ in r["bp"]]
+        parts = [split(x, len(r["people"])) for x, _ in r["wk"]]
         for i, person in enumerate(r["people"]):
             rows.append((person, tool, [parts[w][i] for w in range(len(labels))]))
     totals = [sum(v[w] for _, _, v in rows) for w in range(len(labels))]
@@ -515,7 +526,7 @@ def chart_qa2(out, product, res, snap, actuals):
     labels = ["Before\nstart"] + weeks
     goals = {}
     for tool, r in res.items():
-        parts = [split(x, len(r["people"])) for x, _ in r["bp"]]
+        parts = [split(x, len(r["people"])) for x, _ in r["wk"]]
         for i, person in enumerate(r["people"]):
             goals[person] = [0] + [parts[w][i] for w in range(len(weeks))]
     people = list(goals)

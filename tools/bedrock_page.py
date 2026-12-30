@@ -748,7 +748,7 @@ def build_html(data, res_by_product, actuals, hist, today, defects, uncounted=No
                 all_keys += pk
                 rows.append([f"Before the plan started ({pre['label']})", "",
                              keys_cell(pre["actual"], pk, f"{fb} ORDER BY key", flags)])
-            for wi, (gp, _) in enumerate(r["bp"]):
+            for wi, (gp, _) in enumerate(r["wk"]):
                 actual_cell = ""
                 if wk_actual[wi] is not None:
                     lo = starts[wi].isoformat()
@@ -758,7 +758,7 @@ def build_html(data, res_by_product, actuals, hist, today, defects, uncounted=No
                     actual_cell = keys_cell(wk_actual[wi], wk, f'{fb} and updated >= "{lo}" ORDER BY key', flags)
                 rows.append([weeks[wi], n(gp), actual_cell])
             total_actual = sum(x for x in wk_actual if x is not None) + (pre["actual"] if pre else 0)
-            rows.append(["Total", n(sum(x for x, _ in r["bp"])),
+            rows.append(["Total", n(sum(x for x, _ in r["wk"])),
                          keys_cell(total_actual, all_keys, f"{fb} ORDER BY key", flags)])
             a(table(["Week", "Goal (plan)", "Actual"], rows, bold_last=True))
             a("<p>The Actual numbers are links: each opens the test cases whose Automated label was added in that "
