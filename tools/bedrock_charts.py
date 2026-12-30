@@ -168,15 +168,25 @@ def compute(product, counts):
         n = len(people)
         rp, rt = RATE[product][tool][0] * n, RATE[product][tool][1] * n
         # The plan must finish by the end date: raise the rate if needed, using the working days still left.
-        left = len(work_days(max(datetime.date.today(), EXEC_START[product]), END_DATE[product])) or 1
+        base = max(datetime.date.today(), EXEC_START[product])
+        left = len(work_days(base, END_DATE[product])) or 1
         if tool == "Playwright":
             # Playwright plan = the team pace that finishes the remaining work on the end date (29 Jan).
             rp = math.ceil(start / left)
         else:
             rp = max(rp, math.ceil(start / left))
         rt = max(rt, rp)
+        # The plan starts from today's open count, so each week's goal is its working days from today on.
+        # Weeks already past get a goal of 0; the holiday weeks stay 0 because they have no working days.
+        week_starts = [datetime.date.fromisoformat(s) for s in WEEK_STARTS[product]]
+        wdays = []
+        for i, s in enumerate(week_starts):
+            e = (week_starts[i + 1] - datetime.timedelta(days=1)) if i + 1 < len(week_starts) \
+                else s + datetime.timedelta(days=6)
+            lo, hi = max(s, base), min(e, END_DATE[product])
+            wdays.append(len(work_days(lo, hi)) if lo <= hi else 0)
         res[tool] = dict(start=start, rp=rp, rt=rt, people=people,
-                         bp=burn(start, rp, days), bt=burn(start, rt, days))
+                         bp=burn(start, rp, wdays), bt=burn(start, rt, wdays))
     return res
 
 
